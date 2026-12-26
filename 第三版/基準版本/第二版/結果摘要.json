@@ -1,0 +1,18 @@
+{
+  "version": "第二版",
+  "materials": 33,
+  "scenario_count": 7128,
+  "export_sensitivity_scenarios": 792,
+  "comparison_rows": 99,
+  "primary_mode": "export_screen",
+  "m0_median_gap": 0.1954613673273125,
+  "m1_median_gap": 0.19607407509771013,
+  "m2_median_gap": 0.037162309194475586,
+  "screen_changed_materials": 9,
+  "expanded_improved_materials": 21,
+  "m0_zero_gap": 8,
+  "m1_zero_gap": 7,
+  "m2_zero_gap": 15,
+  "primary_cost_complete": 21,
+  "expanded_cost_complete": 2
+}

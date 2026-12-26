@@ -1,0 +1,16 @@
+{
+  "score_rows": 1931,
+  "matched_model_rows": 507,
+  "missing_model_rows": 0,
+  "partner_materials": 33,
+  "partner_high_quadrant": 8,
+  "wgi_sha256": "67c38d2e9253fb1a72ee302c3b7c47b2ba7b177a04673163796ca1666f506ecb",
+  "risk_year": 2025,
+  "risk_window": [
+    2023,
+    2024,
+    2025
+  ],
+  "not_probability": true,
+  "partner_monte_carlo_reused": false
+}

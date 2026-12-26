@@ -1,0 +1,6 @@
+﻿source,poster_use,url,verification,access
+Jüttner et al. (2003),背景：風險來源與後果須區分,https://doi.org/10.1080/13675560310001627016,出版資訊與摘要核對；另讀作者稿全文的basic constructs與risk sources/consequences段落。,https://www.academia.edu/18081658/Supply_chain_risk_management_outlining_an_agenda_for_future_research
+Tang (2006),背景：韌性策略存在成本取捨,https://doi.org/10.1080/13675560500405584,出版資訊與摘要核對，摘要明列策略成本；未宣稱逐頁閱讀全文。,https://www.tandfonline.com/doi/abs/10.1080/13675560500405584
+World Bank (2026),方法：WGI六面向與0–100分數,https://www.worldbank.org/en/publication/worldwide-governance-indicators,官網確認2026 Update、六面向、0–100尺度及歷史重估。分析使用第三版凍結工作簿。,第三版/資料庫/外部資料/wgidataset_with_sourcedata-2026.xlsx
+財政部關務署（無日期）,方法：台灣進口資料,https://portal.sw.nat.gov.tw/APGA/GA30,官網說明確認統計資料入口；本次使用第三版原始Excel，沒有重新下載或改寫下載日期。,https://web.customs.gov.tw/singlehtml/1207?cntId=cus1_93374_1207
+UNSD (n.d.),方法：全球出口資料來源,https://comtradeplus.un.org/,UN Comtrade官網確認由UNSD維護之進出口資料庫；本次使用既有8份XLSX。,https://uncomtrade.org/docs/welcome-to-un-comtrade/

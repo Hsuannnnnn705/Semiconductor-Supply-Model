@@ -1,0 +1,71 @@
+{
+  "created_date": "2026-12-17",
+  "file": "文獻統整表.xlsx",
+  "source_workbook": "C:\\Users\\yvonn\\Downloads\\文獻查核表.xlsx",
+  "source_sha256": "285ce92c5009d29cf40246550198f79e7a0c1cf58cef022d1773b0d6aa2707a3",
+  "entries": 36,
+  "core": 3,
+  "events": 2,
+  "sheets": [
+    "先讀我",
+    "文獻總表",
+    "三篇核心比較",
+    "核心APA7",
+    "研究問題對應",
+    "指標與模型依據",
+    "引用與閱讀進度",
+    "資料來源與事件",
+    "引用界線與修正",
+    "原表來源紀錄"
+  ],
+  "status_counts": {
+    "核心選定，尚待正式補引": 2,
+    "海報已正式引用": 2,
+    "資料已入模，海報已列來源": 3,
+    "方法補充，尚未正式補引": 1,
+    "未見第三版正式引用": 28
+  },
+  "checks": [
+    {
+      "check": "XLSX ZIP integrity",
+      "passed": true
+    },
+    {
+      "check": "Ten useful sheets",
+      "passed": true
+    },
+    {
+      "check": "All three selected papers preserved",
+      "passed": true
+    },
+    {
+      "check": "Unique identifiers and DOI deduplication",
+      "passed": true
+    },
+    {
+      "check": "Events kept out of literature total",
+      "passed": true
+    },
+    {
+      "check": "Core three contains one cited and two pending",
+      "passed": true
+    },
+    {
+      "check": "APA italics saved as rich text",
+      "passed": true
+    },
+    {
+      "check": "Actual citation status is separate from inherited plan",
+      "passed": true
+    },
+    {
+      "check": "Human completion fields remain empty",
+      "passed": true
+    },
+    {
+      "check": "Filter tables and frozen panes present",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

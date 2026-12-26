@@ -1,0 +1,16 @@
+{
+  "version": "第三版",
+  "materials": 33,
+  "scenarios": 6030,
+  "budget_frontier_rows": 132,
+  "optimized_primary": 20,
+  "missing_price_fallback_primary": 12,
+  "no_replacement_primary": 1,
+  "governance_improved_primary": 4,
+  "median_gap": 0.19607407509771013,
+  "budget_premium": 0.1,
+  "baseline_year": 2025,
+  "risk_year": 2025,
+  "max_gap_change_vs_v2": 0.0,
+  "not_probability": true
+}

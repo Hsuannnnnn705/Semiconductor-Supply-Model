@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1149.48pt" height="558.696875pt" viewBox="0 0 1149.48 558.696875" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-17T22:11:06.490005</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 558.696875 
+L 1149.48 558.696875 
+L 1149.48 0 
+L 0 0 
+L 0 558.696875 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 239.2 488.946582 
+L 1142.28 488.946582 
+L 1142.28 7.2 
+L 239.2 7.2 
+L 239.2 488.946582 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 239.2 488.946582 
+L 239.2 7.2 
+" clip-path="url(#pe7db6a8134)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m9e85198e77" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9e85198e77" x="239.2" y="488.946582" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: middle" x="239.2" y="518.2" transform="rotate(-0 239.2 518.2)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 483.275676 488.946582 
+L 483.275676 7.2 
+" clip-path="url(#pe7db6a8134)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m9e85198e77" x="483.275676" y="488.946582" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: middle" x="483.275676" y="518.2" transform="rotate(-0 483.275676 518.2)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 727.351351 488.946582 
+L 727.351351 7.2 
+" clip-path="url(#pe7db6a8134)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m9e85198e77" x="727.351351" y="488.946582" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: middle" x="727.351351" y="518.2" transform="rotate(-0 727.351351 518.2)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 849.389189 488.946582 
+L 849.389189 7.2 
+" clip-path="url(#pe7db6a8134)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m9e85198e77" x="849.389189" y="488.946582" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: middle" x="849.389189" y="518.2" transform="rotate(-0 849.389189 518.2)">25</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: middle" x="690.74" y="547.2" transform="rotate(-0 690.74 547.2)">替代治理暴露降幅（%）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="m0a853dc0c2" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m0a853dc0c2" x="239.2" y="424.096081" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: end" x="232.2" y="435.22279" transform="rotate(-0 232.2 435.22279)">螢石</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m0a853dc0c2" x="239.2" y="331.452507" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: end" x="232.2" y="342.579216" transform="rotate(-0 232.2 342.579216)">石英反應管及支撐器</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m0a853dc0c2" x="239.2" y="238.808934" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: end" x="232.2" y="249.935643" transform="rotate(-0 232.2 249.935643)">丙二酚型環氧樹脂</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m0a853dc0c2" x="239.2" y="146.16536" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: end" x="232.2" y="157.292069" transform="rotate(-0 232.2 157.292069)">鋁</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 239.2 461.15351 
+L 358.483827 461.15351 
+L 358.483827 387.038651 
+L 239.2 387.038651 
+z
+" clip-path="url(#pe7db6a8134)" style="fill: #757575"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 239.2 368.509937 
+L 415.336933 368.509937 
+L 415.336933 294.395078 
+L 239.2 294.395078 
+z
+" clip-path="url(#pe7db6a8134)" style="fill: #757575"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 239.2 275.866363 
+L 483.311325 275.866363 
+L 483.311325 201.751504 
+L 239.2 201.751504 
+z
+" clip-path="url(#pe7db6a8134)" style="fill: #757575"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 239.2 183.22279 
+L 812.00787 183.22279 
+L 812.00787 109.107931 
+L 239.2 109.107931 
+z
+" clip-path="url(#pe7db6a8134)" style="fill: #757575"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 939.697189 488.946582 
+L 939.697189 7.2 
+" clip-path="url(#pe7db6a8134)" style="fill: none; stroke: #bfbfbf; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 239.2 488.946582 
+L 239.2 7.2 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 239.2 488.946582 
+L 1142.28 488.946582 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 22px; font-family: 'Microsoft JhengHei'" transform="translate(1007.972 51.104795)">新增支出</text>
+    <text style="font-size: 22px; font-family: 'Microsoft JhengHei'" transform="translate(1007.972 73.104795)">百萬美元</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: start" x="365.806098" y="433.849499" transform="rotate(-0 365.806098 433.849499)">4.89%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: middle" x="1051.972" y="433.849499" transform="rotate(-0 1051.972 433.849499)">0.10</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: start" x="422.659203" y="341.205925" transform="rotate(-0 422.659203 341.205925)">7.22%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: middle" x="1051.972" y="341.205925" transform="rotate(-0 1051.972 341.205925)">0.74</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: start" x="490.633596" y="248.562352" transform="rotate(-0 490.633596 248.562352)">10.00%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: middle" x="1051.972" y="248.562352" transform="rotate(-0 1051.972 248.562352)">0.17</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: start" x="819.33014" y="155.918778" transform="rotate(-0 819.33014 155.918778)">23.47%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: middle" x="1051.972" y="155.918778" transform="rotate(-0 1051.972 155.918778)">20.66</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe7db6a8134">
+   <rect x="239.2" y="7.2" width="903.08" height="481.746582"/>
+  </clipPath>
+ </defs>
+</svg>

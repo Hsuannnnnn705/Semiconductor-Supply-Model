@@ -1,0 +1,182 @@
+[
+  {
+    "file": "GXX_GovernanceAllocation_Poster.html",
+    "bytes": 27659,
+    "sha256": "2317a6cac2015d061f840bd81c4c6db12e8babace22dd5adf581bf609b2c1339"
+  },
+  {
+    "file": "GXX_GovernanceAllocation_Poster.pdf",
+    "bytes": 271156,
+    "sha256": "a0a233c774243d5af9f518e674e3bdb874a0251d8dc4855e639b7f46af5a7fe2"
+  },
+  {
+    "file": "GXX_GovernanceAllocation_Poster.pptx",
+    "bytes": 10424,
+    "sha256": "92abd67f95b4ba61649a266fec7840c342be5adf5a9ca4f1a6cb573d092baee0"
+  },
+  {
+    "file": "GXX_GovernanceAllocation_Poster.svg",
+    "bytes": 27995,
+    "sha256": "0f3d519a1c0d76e027b04b7c78894b9cf035d36228fee39c35246a4b550ccc2f"
+  },
+  {
+    "file": "交付說明.txt",
+    "bytes": 1198,
+    "sha256": "ba3a6f189dc936e7a14e35e0f79d2881392037f9c984fdf54893e065b174ebc7"
+  },
+  {
+    "file": "圖表/圖1_四模式缺口中位數.pdf",
+    "bytes": 32245,
+    "sha256": "791c5c82b7c930095fa2920e5482368a13f7b5239ef27c1fe360c27a0db66697"
+  },
+  {
+    "file": "圖表/圖1_四模式缺口中位數.png",
+    "bytes": 152179,
+    "sha256": "3b9cd552d5860038ebfecba4d6c6d1b8d2af2938e1fe3560f3859deb60c157f4"
+  },
+  {
+    "file": "圖表/圖1_四模式缺口中位數.svg",
+    "bytes": 9988,
+    "sha256": "ae8855eb7c8584f4f2761462ff9adc37ac671f5b2f037258757cee5e15022374"
+  },
+  {
+    "file": "圖表/圖2_替代治理暴露降幅.pdf",
+    "bytes": 32678,
+    "sha256": "56d19d500d39e00541de43519a85e12d2fae724c86d1927de5b3c7adea305d0d"
+  },
+  {
+    "file": "圖表/圖2_替代治理暴露降幅.png",
+    "bytes": 177496,
+    "sha256": "fc1c37433ece58a5664d9d469e21081b575cd5ca06448c2e24ca5c42130e5e69"
+  },
+  {
+    "file": "圖表/圖2_替代治理暴露降幅.svg",
+    "bytes": 9491,
+    "sha256": "f964f7f4bebff948a0d29772c86935bad3bbd560938c1e14547c26b353841e3b"
+  },
+  {
+    "file": "圖表/圖2_資料.csv",
+    "bytes": 273,
+    "sha256": "e8140c6d0185120b4b7c8e34e59255dd2a25b4c73d04e2f460b8e9c2d624a592"
+  },
+  {
+    "file": "圖表/圖3_最佳化可用範圍.pdf",
+    "bytes": 26556,
+    "sha256": "21d78d8f48345badace468a7af86fa9bc6cacc030a033b672bfc30eb4b6bd75a"
+  },
+  {
+    "file": "圖表/圖3_最佳化可用範圍.png",
+    "bytes": 67513,
+    "sha256": "87f243e5ef8bebf461f72eeaa23eb9b0f9614affd17eb542fc189392ad71cafb"
+  },
+  {
+    "file": "圖表/圖3_最佳化可用範圍.svg",
+    "bytes": 2500,
+    "sha256": "eb8ab789ec1eace3e30387fbb497057900eb536d03fe019e58637a6f762cb652"
+  },
+  {
+    "file": "圖表/圖4_配置流程.png",
+    "bytes": 92785,
+    "sha256": "ca73a23d8bda1c74b3540be4cec3568ac6a35e9b14e0f049d2eff1958bb7dab3"
+  },
+  {
+    "file": "圖表/圖4_配置流程.svg",
+    "bytes": 28026,
+    "sha256": "3ef287023c4dcf4559b01d26612e04805754ea20815bf66f00113541081c52bd"
+  },
+  {
+    "file": "報告講稿與模擬問答.docx",
+    "bytes": 41574,
+    "sha256": "7db2a6d05a85cd4da1052fb488bff70c36ea4db7c8a9725332341ef4d25bedcd"
+  },
+  {
+    "file": "報告講稿與模擬問答.md",
+    "bytes": 9969,
+    "sha256": "a4302a1e4ff628da3d0d0c4c7ad87e586d72822937186044286270d1ae1e75b4"
+  },
+  {
+    "file": "海報文字稿.txt",
+    "bytes": 4064,
+    "sha256": "fe2b5589c8e1aecd3e1f53f71bb5a66ecd2d14a71caf049f6b295d2eba3994f7"
+  },
+  {
+    "file": "海報預覽.png",
+    "bytes": 1043435,
+    "sha256": "a8c53cb9d96d58edbf9059224b3caa3b1a976cd16c391498ea2faa3bf795218d"
+  },
+  {
+    "file": "製作程式/build_poster.py",
+    "bytes": 25735,
+    "sha256": "66aeb771fe02df55edb7196337e245eb6c2ae6ebb83e9c6e653fd70808f02c6a"
+  },
+  {
+    "file": "製作程式/export_and_check.py",
+    "bytes": 6569,
+    "sha256": "d0ef2b27e0fcd7819a1d11783401d2153ffd8fca381c0ebf7aa037436536cf0c"
+  },
+  {
+    "file": "製作程式/report_materials.py",
+    "bytes": 15149,
+    "sha256": "f0d9494a23ce02e83a8b75f0e80dd9208e6751bc4e6ac50fce22ebaa3f6135f1"
+  },
+  {
+    "file": "製作程式/版面物件.json",
+    "bytes": 39162,
+    "sha256": "fece8cf05b5b90e9e00ed5635ab37afc729c11e671c7a90e09e09adbdc4f4010"
+  },
+  {
+    "file": "規範來源/Poster_Template_70x99cm.pdf",
+    "bytes": 205008,
+    "sha256": "baec57231a49306114277e63607db5bb95432143712592d29d6bc58a0e18fb99"
+  },
+  {
+    "file": "規範來源/Poster_Template_70x99cm_文字.txt",
+    "bytes": 2157,
+    "sha256": "5f36eeaec3a490a59ca49ae265662c4593ef4ece1722879753d94fe8d043cec1"
+  },
+  {
+    "file": "規範來源/學術海報製作指南.pdf",
+    "bytes": 130004,
+    "sha256": "f9a619b5f53516aaad1a70b5d1cd8b0e2bd1117430d53377c0e706ccb22b5b9e"
+  },
+  {
+    "file": "規範來源/學術海報製作指南_文字.txt",
+    "bytes": 6495,
+    "sha256": "ece2d4998e98fea840d1c5d18c0611fcdf696e2003adca26a6330fbe2733363e"
+  },
+  {
+    "file": "規範來源/管理與科技專題_期末專題Checklist與評分規準表.pdf",
+    "bytes": 794973,
+    "sha256": "aef85bfe94d79d2af6e1b4dd11511a540e31135f8899d28c2a33abca7bd9f9e8"
+  },
+  {
+    "file": "規範來源/管理與科技專題_期末專題Checklist與評分規準表_文字.txt",
+    "bytes": 28274,
+    "sha256": "b32c6ff1e75555bc09436dc7ed921508113ad18ed8580d9fed6bfefb0cc67ebc"
+  },
+  {
+    "file": "驗證/文獻與來源查核.csv",
+    "bytes": 1422,
+    "sha256": "b1d611e02eb46e0dbbf336d92df33e8c3a819d2446e407fc4022c37c56f0eb13"
+  },
+  {
+    "file": "驗證/海報交付檢查.json",
+    "bytes": 2653,
+    "sha256": "e24908434eb30ebb6f234e5eaad058f4884b277fa82e462522c46cc5a388bb81"
+  },
+  {
+    "file": "驗證/海報數值追溯.csv",
+    "bytes": 565,
+    "sha256": "478771fc36b73300af859904fba2b4a191e055eeb377e86e273510e18012c2a2"
+  },
+  {
+    "file": "驗證/海報縮圖.png",
+    "bytes": 882465,
+    "sha256": "d273ea0238c6f3e690bcfa3d65b3e5911d3474bd518f0bc625a44524f0cfd8ca"
+  },
+  {
+    "file": "驗證/版面規格.json",
+    "bytes": 429,
+    "sha256": "4e1dd241d997dd5da31e9c69429dc5f2321edaa99a8769d5cf103145109823c4"
+  }
+]

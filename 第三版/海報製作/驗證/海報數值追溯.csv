@@ -1,0 +1,4 @@
+﻿item,value,file,field
+圖1 M0/M1/M2/M3中位缺口率,19.55% / 19.61% / 3.72% / 19.61%,第三版/輸出結果/完整分析摘要.json,median_gaps
+圖2 四項治理暴露與額外採購支出,鋁23.47%/20.66；丙二酚型環氧10.00%/0.17；石英7.22%/0.74；螢石4.89%/0.10（百萬USD）,第三版/輸出結果/第二三版比較.csv,governance_exposure_reduction;additional_spend_usd
+圖3可認定範圍,20完成、12缺價、1無替代量,第三版/輸出結果/結果摘要.json,optimized_primary;missing_price_fallback_primary;no_replacement_primary

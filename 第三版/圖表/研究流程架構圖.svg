@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="735.12pt" viewBox="0 0 907.2 735.12" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-17T21:31:36.282644</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 735.12 
+L 907.2 735.12 
+L 907.2 0 
+L 0 0 
+z
+" style="fill: #f3f6fa"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 46.26 166.3128 
+L 860.94 166.3128 
+Q 867.636 166.3128 867.636 159.66 
+L 867.636 99.7848 
+Q 867.636 93.132 860.94 93.132 
+L 46.26 93.132 
+Q 39.564 93.132 39.564 99.7848 
+L 39.564 159.66 
+Q 39.564 166.3128 46.26 166.3128 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #ffffff; stroke: #126e7c; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 46.26 279.9648 
+L 436.86 279.9648 
+Q 443.556 279.9648 443.556 273.312 
+L 443.556 192.924 
+Q 443.556 186.2712 436.86 186.2712 
+L 46.26 186.2712 
+Q 39.564 186.2712 39.564 192.924 
+L 39.564 273.312 
+Q 39.564 279.9648 46.26 279.9648 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #ffffff; stroke: #126e7c; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 470.34 279.9648 
+L 860.94 279.9648 
+Q 867.636 279.9648 867.636 273.312 
+L 867.636 192.924 
+Q 867.636 186.2712 860.94 186.2712 
+L 470.34 186.2712 
+Q 463.644 186.2712 463.644 192.924 
+L 463.644 273.312 
+Q 463.644 279.9648 470.34 279.9648 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #ffffff; stroke: #795493; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 241.56 164.432496 
+Q 241.56 173.517876 241.56 180.926205 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 244.56 174.926205 
+L 241.56 180.926205 
+L 238.56 174.926205 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 665.64 164.432496 
+Q 665.64 173.517876 665.64 180.926205 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 668.64 174.926205 
+L 665.64 180.926205 
+L 662.64 174.926205 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 46.26 388.0728 
+L 860.94 388.0728 
+Q 867.636 388.0728 867.636 381.42 
+L 867.636 312.12 
+Q 867.636 305.4672 860.94 305.4672 
+L 46.26 305.4672 
+Q 39.564 305.4672 39.564 312.12 
+L 39.564 381.42 
+Q 39.564 388.0728 46.26 388.0728 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #ffffff; stroke: #126e7c; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 241.56 281.966514 
+Q 241.56 292.717103 241.56 301.79064 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 244.56 295.79064 
+L 241.56 301.79064 
+L 238.56 295.79064 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 665.64 281.966514 
+Q 665.64 292.717103 665.64 301.79064 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 668.64 295.79064 
+L 665.64 301.79064 
+L 662.64 295.79064 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 46.26 496.1808 
+L 436.86 496.1808 
+Q 443.556 496.1808 443.556 489.528 
+L 443.556 411.912 
+Q 443.556 405.2592 436.86 405.2592 
+L 46.26 405.2592 
+Q 39.564 405.2592 39.564 411.912 
+L 39.564 489.528 
+Q 39.564 496.1808 46.26 496.1808 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #ffffff; stroke: #126e7c; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 470.34 496.1808 
+L 860.94 496.1808 
+Q 867.636 496.1808 867.636 489.528 
+L 867.636 411.912 
+Q 867.636 405.2592 860.94 405.2592 
+L 470.34 405.2592 
+Q 463.644 405.2592 463.644 411.912 
+L 463.644 489.528 
+Q 463.644 496.1808 470.34 496.1808 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #ffffff; stroke: #126e7c; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 241.56 390.624448 
+Q 241.56 396.388498 241.56 400.475497 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 244.56 394.475497 
+L 241.56 400.475497 
+L 238.56 394.475497 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 665.64 390.624448 
+Q 665.64 396.388498 665.64 400.475497 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 668.64 394.475497 
+L 665.64 400.475497 
+L 662.64 394.475497 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 46.26 612.6048 
+L 436.86 612.6048 
+Q 443.556 612.6048 443.556 605.952 
+L 443.556 522.792 
+Q 443.556 516.1392 436.86 516.1392 
+L 46.26 516.1392 
+Q 39.564 516.1392 39.564 522.792 
+L 39.564 605.952 
+Q 39.564 612.6048 46.26 612.6048 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #ffffff; stroke: #126e7c; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 470.34 612.6048 
+L 860.94 612.6048 
+Q 867.636 612.6048 867.636 605.952 
+L 867.636 522.792 
+Q 867.636 516.1392 860.94 516.1392 
+L 470.34 516.1392 
+Q 463.644 516.1392 463.644 522.792 
+L 463.644 605.952 
+Q 463.644 612.6048 470.34 612.6048 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #ffffff; stroke: #795493; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 241.56 498.731771 
+Q 241.56 505.880327 241.56 511.351833 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 244.56 505.351833 
+L 241.56 511.351833 
+L 238.56 505.351833 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 665.64 498.731771 
+Q 665.64 505.880327 665.64 511.351833 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 668.64 505.351833 
+L 665.64 511.351833 
+L 662.64 505.351833 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 447.227275 564.372 
+Q 452.761382 564.372 456.618439 564.372 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 450.618439 561.372 
+L 456.618439 564.372 
+L 450.618439 567.372 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 46.26 712.3968 
+L 860.94 712.3968 
+Q 867.636 712.3968 867.636 705.744 
+L 867.636 636.444 
+Q 867.636 629.7912 860.94 629.7912 
+L 46.26 629.7912 
+Q 39.564 629.7912 39.564 636.444 
+L 39.564 705.744 
+Q 39.564 712.3968 46.26 712.3968 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #ffffff; stroke: #126e7c; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 241.56 615.156448 
+Q 241.56 620.920498 241.56 625.007497 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 244.56 619.007497 
+L 241.56 625.007497 
+L 238.56 619.007497 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 665.64 615.156448 
+Q 665.64 620.920498 665.64 625.007497 
+" clip-path="url(#p76879bdbf0)" style="fill: none; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 668.64 619.007497 
+L 665.64 625.007497 
+L 662.64 619.007497 
+z
+" clip-path="url(#p76879bdbf0)" style="fill: #7c91a3; stroke: #7c91a3; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #183247" x="40.68" y="36.0288" transform="rotate(-0 40.68 36.0288)">研究流程架構｜第三版</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #526477" x="40.68" y="60.4224" transform="rotate(-0 40.68 60.4224)">來源治理資訊 → 供應中斷 → 有容量與預算限制的替代配置</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #126e7c" x="56.304" y="123.998446" transform="rotate(-0 56.304 123.998446)">研究問題</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #263f50" x="56.304" y="144.507769" transform="rotate(-0 56.304 144.507769)">哪些材料同時具有較高來源治理風險，而且供應中斷後難以補足？能否在有限採購預算下改善替代來源的治理暴露？</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #126e7c" x="56.304" y="217.137646" transform="rotate(-0 56.304 217.137646)">01A｜原供應資料</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 237.295969)">90 份進口 XLS：2017–2025 月／年資料</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 252.221906)">8 份出口 XLSX：9 經濟體、37 個 HS6 的全球出口</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #795493" x="480.384" y="217.137646" transform="rotate(-0 480.384 217.137646)">01B｜來源結構與治理資料</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(480.384 237.657094)">33 材料的金額與集中度，由原始月資料重算</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(480.384 252.221906)">凍結 WGI 2026 工作簿：六面向治理分數重新解析</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #126e7c" x="56.304" y="336.333646" transform="rotate(-0 56.304 336.333646)">02｜共同前處理與資料稽核</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 356.437125)">以材料 ID／CCC／HS6／ISO3 配對；排除復進口；保留 33 材料；區分金額與公斤；缺價保留空值，治理缺值列上下界。</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 371.012062)">2025 年作配置基準；2023–2025 年作結構風險觀察；來源檔案 SHA256 與新舊差異保留。</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #126e7c" x="56.304" y="436.125646" transform="rotate(-0 56.304 436.125646)">03A｜材料與中斷情境</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 456.278906)">金額／數量治理加權 HHI 分別計算</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 470.788031)">批次減供 25／50／100%；工具可連續調整</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 485.811)">比較數量最大、金額最大與治理貢獻最大來源</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #126e7c" x="480.384" y="436.125646" transform="rotate(-0 480.384 436.125646)">03B｜建立可行替代集合</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(480.384 456.645937)">M0：歷史額外供應潛力</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(480.384 471.220031)">M1：歷史渠道加全球出口規模參考限制</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(480.384 485.810156)">M2：新出口候選探索，品級與資格未驗證</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #126e7c" x="56.304" y="547.005646" transform="rotate(-0 56.304 547.005646)">04A｜M1 成本基準</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 567.531)">先最大化補貨量，再計算該數量的最低採購費 Cmin</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 582.105094)">保留缺口、缺價與容量回退旗標</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 596.323969)">M0／M1／M2 重新計算以確認第二版可重現</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #795493" x="480.384" y="547.005646" transform="rotate(-0 480.384 547.005646)">04B｜M3 預算內治理配置</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(480.384 566.465344)">維持 M1 最大補貨量；採購費不超過 Cmin × (1 + β)</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(480.384 581.485781)">最小化 Σ(替代公斤 × 治理風險權重)</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(480.384 595.614375)">β = 0%、5%、10%、25%；主情境 10%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'Microsoft JhengHei'; text-anchor: start; fill: #126e7c" x="56.304" y="660.657646" transform="rotate(-0 56.304 660.657646)">05｜結果比較、查核與管理意涵</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 680.77125)">輸出：剩餘缺口率、替代配置、採購費與治理暴露權衡；以條件限制與手算案例查核，形成備援優先順序。</text>
+    <text style="font-size: 10.8px; font-family: 'Microsoft JhengHei'; fill: #263f50" transform="translate(56.304 695.341125)">治理指標不等於斷供機率；缺價不宣稱預算最佳化；未納入停產損失；新增治理資訊不代表供應容量增加。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p76879bdbf0">
+   <rect x="7.2" y="7.2" width="892.8" height="720.72"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,687 @@
+[
+  {
+    "file": "資料庫/原始進口Excel/年/中端/1.2氯化氫(年).xls",
+    "bytes": 21504,
+    "sha256": "f5dd3524d47ab548d5675fe671743d77e639e6edd1a846cfd8edc0f01aabb765"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/1.84硫酸(年).xls",
+    "bytes": 25600,
+    "sha256": "c40b2014d85f0e3d533bcf8325f655894b0058fed01e8b0b40ea8cb3e400c660"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/乾冰(年).xls",
+    "bytes": 19456,
+    "sha256": "69a29111a0cc1eeb89ff7f7d467c2ecf9cb9241accec450be7e425fe42cf7add"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/六氟化硫(年).xls",
+    "bytes": 20480,
+    "sha256": "704e39d69d452073237dae0c87c58b958eb86a5e78048758925cd383cdbcc616"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/其他供照相用化學製品（凡立水、膠、接著劑及類似品除外）；供照相用之未經混合產品，已作成劑量或零售包裝立即可用者(年).xls",
+    "bytes": 35328,
+    "sha256": "3c14e156c3b67d4317113ec27d27e8cd80f19c704bfac7a04c9d30a248f6201c"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/其他擦光料及類似製品(年).xls",
+    "bytes": 44544,
+    "sha256": "004bba24658b0feb1e1790ea1bb7f1bd489686708dcaa74a8e8beeaf23b3a70e"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/其他非環烴之不飽和氟化衍生物(年).xls",
+    "bytes": 15360,
+    "sha256": "6f34f931afb958c16207fb421a3bc6f8788700feab2642eafdd04412300a555d"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/其他非金屬之鹵化物及氧鹵化物(年).xls",
+    "bytes": 26624,
+    "sha256": "5731adf7ab5408fc552028d41cd058d0fd26300a3ea43828547ba0236a40222f"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/具有相位漂移之多層光罩(年).xls",
+    "bytes": 17920,
+    "sha256": "be1b5ed0ebc7022a8a489f102da409d2af94fb3f8e3b4ca83aa336fb43f3993c"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/單晶粒積體電路、混合積體電路、多晶粒積體電路、薄膜型積體電路、光積體電路之光罩或網線(年).xls",
+    "bytes": 32768,
+    "sha256": "1a45c0ad86ce6be7093dec0480142acb13710528d34585e551a3d7e0e37f5b4a"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/塑膠製研磨墊(年).xls",
+    "bytes": 28160,
+    "sha256": "500d6fb323d557d06461d51780668a7914d4b0d311f66d976d873cbe3c0f930e"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/氟化氫（氫氟酸）(年).xls",
+    "bytes": 24064,
+    "sha256": "7acc6a931050f15c9b9c83e3fef72bb45944606a5e6d2842ace7cbb81dabd98c"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/氨水溶液(年).xls",
+    "bytes": 28160,
+    "sha256": "3df21fcb86d758d3d523354a7de7a54290b05ff66ffabb77d9036bb2aa9073b1"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/異丙醇(年) (2).xls",
+    "bytes": 33792,
+    "sha256": "7b897b80e24713ec15bc3bbc9690b7e7703e4e53af894871a654e96e2c93f970"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/石英反應館及支撐器(年).xls",
+    "bytes": 27136,
+    "sha256": "cfc760370c41aa70f7cadb0f18b72aa0666abcf70201aba0db5cbc1e29dc70a5"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/矽晶圓(3818001010,3818001011,3818001012,3818001013,3818001014,3818001015)年.xls",
+    "bytes": 141312,
+    "sha256": "27f159f0766d65862f61dd5527d673eb56403488676706af33b1b55744ede451"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/砷化鎵晶圓(年).xls",
+    "bytes": 26624,
+    "sha256": "a2d1f164a3f578a9dab9c3af15cd767978083ea9788527a0f8ca53aedbf931ea"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/磷酸(年) (2).xls",
+    "bytes": 31232,
+    "sha256": "c89c79f2aeb2ccb9f159ca1813f54cbf64e9e0c1de5fb39e76bfb4560561714a"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/稀有氣體(年).xls",
+    "bytes": 32256,
+    "sha256": "2fb43a0f65bfac8b402aed01ef02d513d67eb098a5911fd72e659ab488aaefbe"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/紡織製研磨墊(年).xls",
+    "bytes": 31744,
+    "sha256": "fc844a40c640c62008f5ab67226bc836caa2a11583d34cfe0f9c423c7f291333"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/過氧化氫(年).xls",
+    "bytes": 31232,
+    "sha256": "c89c79f2aeb2ccb9f159ca1813f54cbf64e9e0c1de5fb39e76bfb4560561714a"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/中端/鈰之化合物(年).xls",
+    "bytes": 43008,
+    "sha256": "4cc543a89cddd1e5c5a66190ce076503526a28f4bcf7ff6a85ddf06c2046fef6"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/其他稀土金屬(年).xls",
+    "bytes": 20480,
+    "sha256": "36e26e3b9929c28996e61c7e3b7e75fae7d0810b5cd40b860a623f1273ffdf69"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/其他鹼金屬或鹼土金屬(年).xls",
+    "bytes": 22016,
+    "sha256": "4f564f256b20b2003fa6d8b954eb979177b51b0067bb4e3b8cf20e3726555d7a"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/多晶矽(年).xls",
+    "bytes": 25088,
+    "sha256": "5549e4fb43749f33fe2bda0a00b7976ebcc202e188fbfca684cc1c504dfda542"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/未經塑性加工之鈦；粉(年).xls",
+    "bytes": 24064,
+    "sha256": "be4ca0ce2449480fe95c6463f68a762a5ba8b9ec120930cf4a392c36d51b2cbc"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/矽晶棒(年).xls",
+    "bytes": 25088,
+    "sha256": "ca0a2d2d5aa160afc3f0cd4506b1ff06b0540371aecfdceb6d53f4a18afd498d"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/螢石(年).xls",
+    "bytes": 19456,
+    "sha256": "6456c3f8aa99bd16424eed61eadabd00ef35f6b80f91b5aa1afea200b3e735d1"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/鈀，未鍛造者或粉狀(年).xls",
+    "bytes": 22528,
+    "sha256": "730b90cf43412b5639af3d3864141b6a69e4a7b472e55e3dace4f42bd3bddd4c"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/鈧，不論是否互相混合或合金(年).xls",
+    "bytes": 13824,
+    "sha256": "d795928319fcd8907d7396104c8ac7914c4dbef658d0dc1598771f0361864578"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/鉑，未鍛造者或粉狀(年).xls",
+    "bytes": 23040,
+    "sha256": "28f1b7deee5e87448465f5dc67422f4f6dea360693823ba0e579cac1fdfbde95"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/銠，未鍛造者或粉狀(年).xls",
+    "bytes": 16384,
+    "sha256": "5252a79786884d5c6005137ac85bbb494f3b7b5a6a2bfee7e3b13750ae26a7a1"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/銥，鋨及釕，未鍛造者或粉狀(年).xls",
+    "bytes": 21504,
+    "sha256": "3e8553cbb6121b713f03a133a61af9acc7c1abd0236c2981171cb2ec03a24fec"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/鋁(年).xls",
+    "bytes": 44544,
+    "sha256": "088d7c02134332e88b94abb55f63c0af2ba7b0bbf51eb339f1b929bfb5d618fb"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/鍺(年).xls",
+    "bytes": 16896,
+    "sha256": "e22f240235093f00919a2bbfff85a5e5ea609cbe8ff56668d331d2eb68780cd3"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/鎢粉(年).xls",
+    "bytes": 21504,
+    "sha256": "808031773b8d5207473225a170d48d918836a0b22e523b1a0b0b12ea11c749c5"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/鎢酸鹽(年).xls",
+    "bytes": 22016,
+    "sha256": "c46a31f0e98f2186a2f4ca772a8f61827e73e8aff4c93fc0b47e8dce801fedb7"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/前端/陰極及陰極型精煉銅，未經塑性加工者(年).xls",
+    "bytes": 35328,
+    "sha256": "16616a39aea4d092abc7474c3e0ccdee833e003feabbee01551fa7c9df26bd50"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/後端/丙二酚型環氧樹脂(年).xls",
+    "bytes": 32256,
+    "sha256": "a28fba58315d57530569ef9de1f27f17489c4c9c0e456a38dba6f066757bf565"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/後端/其他環氧樹脂，初級狀態(年).xls",
+    "bytes": 45568,
+    "sha256": "230c51df6af43e73102e186443396cc5cdc11b136f6ca44f8d2d51b07a311f2b"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/後端/單晶粒積體電路、混合積體電路、多晶粒積體電路、薄膜型積體電路、光積體電路之光罩或網線(年) (2).xls",
+    "bytes": 48128,
+    "sha256": "cf32297c426cf35b78c8ff241acb55cee88aa8302afde91538eab70dda01e99f"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/後端/硬質多層印刷電路(有機封裝基板)(年).xls",
+    "bytes": 41472,
+    "sha256": "3613563e3e55c6b81739dead6a773e84b7cc3763e1aabbfe8720de9136f5268d"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/後端/積體電路用導線架(年).xls",
+    "bytes": 29184,
+    "sha256": "bb3d5bcd45d5ce9a2f5c370873794bf57b6cfb149988b57d97afea264db6661c"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/後端/酚醛清漆樹脂型環氧樹脂(年).xls",
+    "bytes": 23552,
+    "sha256": "bd2edf10ebd54c0cd63ec0a162eb268bc541916d3d653b6c853cbe0f8fcbcb40"
+  },
+  {
+    "file": "資料庫/原始進口Excel/年/後端/陶瓷封裝(待查證85429090001)(年).xls",
+    "bytes": 54784,
+    "sha256": "f051fd91aabd66d0f2f69fb84512f10bde08301ff9135af320387cee925675ee"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/1.2氯化氫(月).xls",
+    "bytes": 83456,
+    "sha256": "f01321496f48003cfe84577717e511be238d097f9ab3d78c479a7c52092ad6e2"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/1.84硫酸(月).xls",
+    "bytes": 105472,
+    "sha256": "2e4114000dc8c81ae07184f79961fbe52640d04ae57172b84d6970a2df0efe50"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/乾冰(月).xls",
+    "bytes": 56832,
+    "sha256": "f905ec4c17b58e41e07690136f862ddd4e51bfb73b8013fea8f44aa696319838"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/六氟化硫(月).xls",
+    "bytes": 72704,
+    "sha256": "fffd0cd4ecde93f4a184bd305b472dadcd3665e39f8f3bd1dd4f043567da5a64"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/其他供照相用化學製品（凡立水、膠、接著劑及類似品除外）；供照相用之未經混合產品，已作成劑量或零售包裝立即可用者(月).xls",
+    "bytes": 168448,
+    "sha256": "9231e085e239a07ea57dd877745fc632423eb37328ba34dd61e50d17f25d9235"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/其他擦光料及類似製品(月).xls",
+    "bytes": 207872,
+    "sha256": "94c4bd71498142a3ca180e7ca0278702b7a1c090908bf9c799c2e9f104909f7b"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/其他非環烴之不飽和氟化衍生物(月).xls",
+    "bytes": 32768,
+    "sha256": "884ba08079ebb18169adbb557840c84847b3ed07d9f0722d27b1bca21394ee00"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/其他非金屬之鹵化物及氧鹵化物(月).xls",
+    "bytes": 130048,
+    "sha256": "e9454a678b071aba3a19caae93c3e8520e363c2b9340933494529bebfeb088b9"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/具有相位漂移之多層光罩(月).xls",
+    "bytes": 41472,
+    "sha256": "2da01cba5cad5a45421a09df70ae8cc01c169c6939e4430a16c3e7a1d8830365"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/單經歷積體電路光罩(月).xls",
+    "bytes": 159744,
+    "sha256": "9a4df5218b5f57809a8b19697ccffc133c29dd3037d5166cf71d485a3f6901d5"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/塑膠製研磨墊_20261116133113.xls",
+    "bytes": 106496,
+    "sha256": "fa7f9b8bc10a23c6cb1d288e659e626aae9e38f5c4c443afc421efad9fd08909"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/氟化氫（氫氟酸）(月).xls",
+    "bytes": 117248,
+    "sha256": "a87f83af384acb6be94f04f32eb5e80f2f41d27ad229bbb541dc92be6a859b84"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/氨水溶液(月).xls",
+    "bytes": 114688,
+    "sha256": "9efdbef13a7bbdeb446664825577fdccc4051b1a22795ecc0712855a7b78f1aa"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/異丙醇(月).xls",
+    "bytes": 170496,
+    "sha256": "3d89d24ea4b5f2478de1a8a8a737892e8f00e1213eb438b666de6ad389cf60db"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/石英反應管及支撐器(月).xls",
+    "bytes": 126976,
+    "sha256": "3d239b4fe77ec428d307ff69271929ac782c32aec20f041d9f8a98050b42b0ff"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/矽晶圓(3818001010,3818001011,3818001012,3818001013,3818001014,3818001015)月.xls",
+    "bytes": 788992,
+    "sha256": "9dcfee982345521ab32f03287f61ccd97ae632720906f0636434ddc7b8df2853"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/砷化鎵晶圓(月).xls",
+    "bytes": 127488,
+    "sha256": "58a90416dad5aa0b0e374dd10ca7f675640a2d5e6afab5b896c1d66ef66379ff"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/磷酸(月).xls",
+    "bytes": 143360,
+    "sha256": "7a153131f3ffd19b618011debcb27173f60a05c3e563d178cf6d57e213d7b6b5"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/稀有氣體(月).xls",
+    "bytes": 146944,
+    "sha256": "1d9fcff81b8457fa83854275c8a25b44387cca936fb6d74dfb2e832bead3bc31"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/紡織製研磨墊_20261116133211.xls",
+    "bytes": 115712,
+    "sha256": "45fec623828b5515d3996c84c9dbb3933bd372c5813016493948662fefadbb2c"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/過氧化氫(月).xls",
+    "bytes": 141312,
+    "sha256": "b90be32c7cf3a5adfca7d8a7d0cb9ed0505e366b421ce57002113ee7f6ad7bb4"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/中端_晶圓製造材料/鈰之化合物(月).xls",
+    "bytes": 179200,
+    "sha256": "f8b9513c637f780686f6921c008a1ce73229206a1bff8a0bd36f77f4765094b1"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/其他稀土金屬(月).xls",
+    "bytes": 50688,
+    "sha256": "67d716a6f88040a3e167fcc80d4be6d57fb74ab31fca76f991af2b5572afc915"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/其他鹼金屬或鹼土金屬(月).xls",
+    "bytes": 68096,
+    "sha256": "40e2bf20c17d8e434b0cdda8e697bd5593304d71f0fe6ff49da94bd4975ce7ed"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/未經塑性加工之鈦；粉(月).xls",
+    "bytes": 82432,
+    "sha256": "896dbfd5d8396279e36e7a2b3dac3792dad2a58c77ba3fc83c231afb25b126ca"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/矽多晶體(月).xls",
+    "bytes": 107520,
+    "sha256": "746f83e4853e2fd49267109443322709c5f3e7d19d10e287d22ca04f7d1fda84"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/矽晶棒(月).xls",
+    "bytes": 109568,
+    "sha256": "6bd1ef7a44a19b3170a25e349568ec18c64dca784075b87da0983f9842943e5a"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/螢石(月).xls",
+    "bytes": 56320,
+    "sha256": "b07c99b547f4ebc22696ed26ea2aaf55d97920e779a0eafa413efe89ee81a615"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/鈀，未鍛造者或粉狀(月).xls",
+    "bytes": 84480,
+    "sha256": "ccf2f23091759d29df04f0e42943e0cfa6b6eb6b9aba709284b326340dd14b3c"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/鈧，不論是否互相混合或合金(月).xls",
+    "bytes": 15872,
+    "sha256": "c2a5806903b4ea285cc8a4b63f8457b8d0f8179bdc3fb329884c91cf0c755599"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/鉑，未鍛造者或粉狀(月).xls",
+    "bytes": 57344,
+    "sha256": "31c06a2eb565b8c529b420675be739bc7c261718d18a4d538de414fe6a057891"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/銠，未鍛造者或粉狀(月).xls",
+    "bytes": 20480,
+    "sha256": "ea5abdc11030fe21e595b6855f6022c3fcdaf96499007781fc9826bb043444a8"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/銥，鋨及釕，未鍛造者或粉狀(月).xls",
+    "bytes": 61440,
+    "sha256": "0c2b833d911f699edc413925221215010adb935dd939e77c2097638e46b64c9b"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/鋁(月).xls",
+    "bytes": 232448,
+    "sha256": "9fa7ff5d83ea8c641f104831af99e39f35944f9bf81557e6e3986825f05340fe"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/鍺(月).xls",
+    "bytes": 29696,
+    "sha256": "2b1265b43ac807cc040b1641ccd6c62effbdc4054b544f568589cb9eb6a0c9b3"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/鎢粉(月).xls",
+    "bytes": 59392,
+    "sha256": "9a6accc69ea3a53e842dcc56b95fbb6f54fad69d9dbb0a51e8be822832f33478"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/鎢酸鹽(月).xls",
+    "bytes": 76800,
+    "sha256": "e88d2877ff7dc1a5f24a65c075bdd640a54ca87ae5d487e294e34e1901e71044"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/前端_上游材料/陰極及陰極型精煉銅，未經塑性加工者(月).xls",
+    "bytes": 178176,
+    "sha256": "f39c96c629b5989752a33e7b316b8a5514671e30d09ed7e8c931b502449665cf"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/後端_封裝與測試材料/丙二酚型環氧樹脂(月).xls",
+    "bytes": 134656,
+    "sha256": "280c90217b0ed7ca2e1198179a742718d28508c06b0311b465ed72e5a4794232"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/後端_封裝與測試材料/其他環氧樹脂，初級狀態(月).xls",
+    "bytes": 240640,
+    "sha256": "4aa0bb2d76e1ff174e5c2256197c734f8f0ba032c6dd69fe8aaec7e22cc374de"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/後端_封裝與測試材料/單晶粒積體電路、混合積體電路、多晶粒積體電路、薄膜型積體電路、光積體電路之光罩或網線(月).xls",
+    "bytes": 159744,
+    "sha256": "da3c958d4399c51f3e9426234a1217705b6f9448c2c94acabb069f6af54b3071"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/後端_封裝與測試材料/硬質多層印刷電路(有機封裝基板)(月).xls",
+    "bytes": 203264,
+    "sha256": "619362f1e2c498433ecbf60158e61f6316e1b2bb49a0818030d92c17c10860eb"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/後端_封裝與測試材料/積體電路用導線架(月).xls",
+    "bytes": 141824,
+    "sha256": "bba9075d6f5b25ac3bcfdd1b1a64b74bd087a45d8978ae5b5550d23df1fbccd3"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/後端_封裝與測試材料/酚醛清漆樹脂型環氧樹脂(月).xls",
+    "bytes": 78848,
+    "sha256": "7d511f3bf4f7757863632e0e07add35d38374cb844f493edf1b205fcca66c3a1"
+  },
+  {
+    "file": "資料庫/原始進口Excel/月/後端_封裝與測試材料/陶瓷封裝(待查證85429090001)(月).xls",
+    "bytes": 270848,
+    "sha256": "cbd7fdad7dcd089ce7d203768bceb95e1710f2a661ebc64e84dd069b516b7110"
+  },
+  {
+    "file": "資料庫/原始出口Excel/CHINA USA JAPAN 1-10.xlsx",
+    "bytes": 73239,
+    "sha256": "06ecfa5bd507a9286a53bb96225f9a512cf53d66eb6db7caffe424fdc8d27a2e"
+  },
+  {
+    "file": "資料庫/原始出口Excel/USA JAPAN CHINA 21-30.xlsx",
+    "bytes": 55714,
+    "sha256": "fabd137e580aa91f142626618fb6e7f9ef3d9f7b97d23e982394412f1dd6c81b"
+  },
+  {
+    "file": "資料庫/原始出口Excel/USA JAPAN CHINA 31-37.xlsx",
+    "bytes": 41677,
+    "sha256": "39eb8e6ed34b5adca1f1459297fe3bc8614fe6f5086f08a87e4558c35ff505bd"
+  },
+  {
+    "file": "資料庫/原始出口Excel/USA JAPAN CHINA11-20.xlsx",
+    "bytes": 53137,
+    "sha256": "8d837c4d1e88e8286d03f70f2946ad9db1b5feeb4dcc68a60d1a7090448383fd"
+  },
+  {
+    "file": "資料庫/原始出口Excel/剩餘 21-30.xlsx",
+    "bytes": 103322,
+    "sha256": "e68ba0e948fc48b764c8d43b54dc21d7072893d126c7aecc3a087a6527997f30"
+  },
+  {
+    "file": "資料庫/原始出口Excel/剩餘1-10.xlsx",
+    "bytes": 85561,
+    "sha256": "82923054104941e30bed96e83bddbe2cf588c5ce92d795a4cba5bac1964d4f44"
+  },
+  {
+    "file": "資料庫/原始出口Excel/剩餘11-20.xlsx",
+    "bytes": 94636,
+    "sha256": "6da2a18d3b1e7e948951be0301d4d7bbacb219ddc114734cb79ab8fd009ff5ee"
+  },
+  {
+    "file": "資料庫/原始出口Excel/剩餘31-37.xlsx",
+    "bytes": 73426,
+    "sha256": "b300daa1d553574319277f040b59a21c4b2146360ee9e71ec0bff00fd2da2b96"
+  },
+  {
+    "file": "資料庫/外部資料/wgidataset_with_sourcedata-2026.xlsx",
+    "bytes": 10958620,
+    "sha256": "67c38d2e9253fb1a72ee302c3b7c47b2ba7b177a04673163796ca1666f506ecb"
+  },
+  {
+    "file": "資料庫/外部資料/WGI來源紀錄.json",
+    "bytes": 826,
+    "sha256": "8b7578667468d81d3f73d8d7fdf38402d75f7d7da80c702c8f34ac9fcbe2cfa8"
+  },
+  {
+    "file": "資料庫/外部資料/國別對照.csv",
+    "bytes": 7932,
+    "sha256": "aa0652ca552145585be98865b61bf363a3c68b43f9c9429ecd5f54743df21db6"
+  },
+  {
+    "file": "資料庫/組員成果/專題成果.zip",
+    "bytes": 1079055,
+    "sha256": "fe00e3e3c20917dfb7022482aa6d64521e07d26e7497f26d5626caa3ce3e9fda"
+  },
+  {
+    "file": "資料庫/組員成果/組員指標對照.csv",
+    "bytes": 7092,
+    "sha256": "c16a8db3b2d3f79174b0522e0bb29214fbc25711a6aeb0195bbbbd0abd491567"
+  },
+  {
+    "file": "設定/供應參數覆寫.csv",
+    "bytes": 99,
+    "sha256": "547583bba64c958eeab847ded584ca54ceabef87d16e593061d03c2755a40b97"
+  },
+  {
+    "file": "設定/模型設定.json",
+    "bytes": 1234,
+    "sha256": "6a8e7f3e93bf55ac6575b77b4dbb282ac7df37ba6313540326d81767858af13d"
+  },
+  {
+    "file": "程式/browser_v3.py",
+    "bytes": 3948,
+    "sha256": "2b88c852b3ef703f6e554fc71829a8024b5cfc1e75ad3dc555f0c2b71fd9541d"
+  },
+  {
+    "file": "程式/build_final.py",
+    "bytes": 25827,
+    "sha256": "e0136468b53ecae69c763d6d6f19adc616db219fcd035684fe3ebae0fea8a21a"
+  },
+  {
+    "file": "程式/build_v3.py",
+    "bytes": 27782,
+    "sha256": "5bfca753d21c3cfe21c99e1e93b3556e08d77a8e23c0ca0938d877829e1d5745"
+  },
+  {
+    "file": "程式/common.py",
+    "bytes": 1228,
+    "sha256": "2d5ad73f5fb1c8f0cbcc58882692bda72e0296ba9ccc4e88094d261f806223cf"
+  },
+  {
+    "file": "程式/full_analysis.py",
+    "bytes": 4574,
+    "sha256": "82b5ff1a9bf0cc27a900331f31a8f6fdb9a3924aab4ce91983e80026198e7ac5"
+  },
+  {
+    "file": "程式/ingest_v2.py",
+    "bytes": 7199,
+    "sha256": "39d2bd11e9eea2b21d3767131069c5ea18e8d0a258de864f6a957a1ab10596fd"
+  },
+  {
+    "file": "程式/legacy_model.py",
+    "bytes": 5803,
+    "sha256": "e8de29d86c8945528276f9d2348a734f73c01ce644fc27c6d2ac8934d3b51f63"
+  },
+  {
+    "file": "程式/live_model.js",
+    "bytes": 12329,
+    "sha256": "c2dfbcda9ac961e4037126f7dc686ec149413c00659bdee24cf14f8ffcc5899c"
+  },
+  {
+    "file": "程式/make_final_tool.py",
+    "bytes": 7106,
+    "sha256": "c38b0991193b29c39001adf8016a02c5c0c0ba5001a907cd99202f85583c56d9"
+  },
+  {
+    "file": "程式/model_v2.py",
+    "bytes": 10324,
+    "sha256": "f9d2f8d16bbcce574880d6ece4211f3412f809b8ffdc5ce2155ea1bfd0c6fff6"
+  },
+  {
+    "file": "程式/model_v3.py",
+    "bytes": 9235,
+    "sha256": "fb0a9f1fdcd5949cd4db50ccda3e92e46720665142026480f627bf331c2e5ed9"
+  },
+  {
+    "file": "程式/parse_import_xls.py",
+    "bytes": 9943,
+    "sha256": "1a98290d98b0c8f240eb80362ede02b3130bdb3617e61662c5717c72a279b301"
+  },
+  {
+    "file": "程式/prepare.py",
+    "bytes": 7294,
+    "sha256": "fd7eddc5e0006d0e1f283814b147920a6416e2b44eef0382eadb1408f831b256"
+  },
+  {
+    "file": "程式/prepare_risk.py",
+    "bytes": 8068,
+    "sha256": "bc9d925316d849bcebf4204f9975d53729fb408f1e19c0ac4c4a9cf4704a2e4b"
+  },
+  {
+    "file": "程式/prepare_v2.py",
+    "bytes": 9522,
+    "sha256": "1e99a9e3e566f61c24b978af9db92cfcbcb377f9f519170290d6d7b21ee03d63"
+  },
+  {
+    "file": "程式/release_v3.py",
+    "bytes": 4429,
+    "sha256": "a958ce78ab6c34ec2947bae00850b985a670a05807482f24879ce4198932b824"
+  },
+  {
+    "file": "程式/run_all.py",
+    "bytes": 2039,
+    "sha256": "8a92995488e56106f079c88b9aa6d6c2b2e6ded363e59f08ed4877877cf49584"
+  },
+  {
+    "file": "程式/tool_v3.html",
+    "bytes": 35994,
+    "sha256": "2318882679c11f8e5cd3f479c9889a304bb995b8d7a4b2b94fe9e30ae3b34352"
+  },
+  {
+    "file": "程式/validate_final_ui.py",
+    "bytes": 7537,
+    "sha256": "46e16d6df910b74f099471d82492e34fa768a1f34e4e7a64672e5cfb78c1f9ea"
+  },
+  {
+    "file": "程式/validate_v3.py",
+    "bytes": 7738,
+    "sha256": "3c11fd50118c473557565a89fff795235ca07ea10bd9bff00927aeddd4613a94"
+  },
+  {
+    "file": "程式/vendor/xlrd/__init__.py",
+    "bytes": 7320,
+    "sha256": "926b88133f1cbad6ad1a38d6dc499a0294c481c1e672c628d027161ffb61d8fd"
+  },
+  {
+    "file": "程式/vendor/xlrd/biffh.py",
+    "bytes": 16651,
+    "sha256": "1a3b41a08f4f34811d6d99864ef7c343c1ee85988b25dda87dda36aa6ba7ce60"
+  },
+  {
+    "file": "程式/vendor/xlrd/book.py",
+    "bytes": 57527,
+    "sha256": "d4b1f1c9631be74641230525642e14b4815e9b9cbca3c337cc00dc74f085ffce"
+  },
+  {
+    "file": "程式/vendor/xlrd/compdoc.py",
+    "bytes": 21091,
+    "sha256": "df191fb896cb44644c74f899541b160201a4b70ec99dafb0de9fe5713093e984"
+  },
+  {
+    "file": "程式/vendor/xlrd/formatting.py",
+    "bytes": 45573,
+    "sha256": "e8c87a18e33b1594e3d1c2781474a5d02568fbc227603bf6288653332704c3a4"
+  },
+  {
+    "file": "程式/vendor/xlrd/formula.py",
+    "bytes": 94460,
+    "sha256": "72011735609a6152b3219c1aec85b4b43702d485f352f86a25750e2fbe57a1ac"
+  },
+  {
+    "file": "程式/vendor/xlrd/info.py",
+    "bytes": 36,
+    "sha256": "030b2f2f9ed9fa598a0c368205f515a24c0cc0fbc92e7f638c6b6a3fd81ebcec"
+  },
+  {
+    "file": "程式/vendor/xlrd/LICENSE",
+    "bytes": 3462,
+    "sha256": "d83272219f4372bb9b601073989ce9a9bccb8b30f615ec4a0b80f3b39781935b"
+  },
+  {
+    "file": "程式/vendor/xlrd/sheet.py",
+    "bytes": 106806,
+    "sha256": "9a1c04a84b5e508418f632b90b25fceecb6e9363265d444e35ff3a91940c858d"
+  },
+  {
+    "file": "程式/vendor/xlrd/timemachine.py",
+    "bytes": 1757,
+    "sha256": "ec2b54ec563a9905bb1d23f91633352bda487cd7b1542b7f3c95c6d8cdc51007"
+  },
+  {
+    "file": "程式/vendor/xlrd/xldate.py",
+    "bytes": 7934,
+    "sha256": "4beb9468b5fc91ab86cb64a45ff33e4be141aaa43a1fd11f4c0569bf914c5f42"
+  },
+  {
+    "file": "程式/完整工具基底.html",
+    "bytes": 25751,
+    "sha256": "479a95ffb7132b8886c67819a33462961b80f0ca7a55c0d89f36cb969d8140b2"
+  }
+]

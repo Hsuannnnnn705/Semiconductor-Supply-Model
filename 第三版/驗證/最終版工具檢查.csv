@@ -1,0 +1,18 @@
+﻿check,passed,observations
+Python/browser parity across all delivered cases and continuous off-grid settings,True,6525
+Live allocations conserve quantity and obey capacities and certified budgets,True,6525
+M3 continuous solver duality gap is negligible,True,6525
+Restored functional page database,True,1
+Restored functional page preprocess,True,1
+Restored functional page model,True,1
+Restored functional page results,True,1
+Continuous budget and shock update immediately off old grid,True,1
+Four-mode comparison and governance tradeoff render,True,1
+Downloaded CSV preserves actual live settings,True,1
+M0-M2 retain alternative strategy controls,True,1
+M3 clearly uses its own fixed-quantity budget objective,True,1
+Public tool contains no team-directed editing guidance,True,1
+Reset restores baseline controls,True,1
+Mobile tool fits viewport,True,1
+No browser script errors,True,0
+Tool operates without remote requests,True,1

@@ -1,0 +1,18 @@
+{
+  "raw_monthly_rows": 34869,
+  "source_first_year": 2017,
+  "source_last_year": 2025,
+  "catalog_materials": 44,
+  "selected_materials": 33,
+  "baseline_year": 2025,
+  "history_start": 2017,
+  "history_end": 2024,
+  "recent_start": 2022,
+  "exclude_tw_reimports": true,
+  "flag_zero_q_positive_v": 894,
+  "flag_positive_q_zero_v": 1692,
+  "main_flag_zero_q_positive_v": 700,
+  "main_flag_positive_q_zero_v": 1455,
+  "candidate_rows": 408,
+  "missing_baseline_prices": 26
+}

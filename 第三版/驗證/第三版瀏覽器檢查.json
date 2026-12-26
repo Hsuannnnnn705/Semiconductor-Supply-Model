@@ -1,0 +1,91 @@
+{
+  "checks": [
+    {
+      "check": "Python/browser parity across all delivered cases and continuous off-grid settings",
+      "passed": true,
+      "observations": 6525
+    },
+    {
+      "check": "Live allocations conserve quantity and obey capacities and certified budgets",
+      "passed": true,
+      "observations": 6525
+    },
+    {
+      "check": "M3 continuous solver duality gap is negligible",
+      "passed": true,
+      "observations": 6525
+    },
+    {
+      "check": "Restored functional page database",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Restored functional page preprocess",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Restored functional page model",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Restored functional page results",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Continuous budget and shock update immediately off old grid",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Four-mode comparison and governance tradeoff render",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Downloaded CSV preserves actual live settings",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "M0-M2 retain alternative strategy controls",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "M3 clearly uses its own fixed-quantity budget objective",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Public tool contains no team-directed editing guidance",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Reset restores baseline controls",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Mobile tool fits viewport",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "No browser script errors",
+      "passed": true,
+      "observations": 0
+    },
+    {
+      "check": "Tool operates without remote requests",
+      "passed": true,
+      "observations": 1
+    }
+  ],
+  "errors": [],
+  "all_passed": true
+}

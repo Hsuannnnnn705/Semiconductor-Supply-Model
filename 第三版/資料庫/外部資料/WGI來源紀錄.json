@@ -1,0 +1,16 @@
+{
+  "retrieved_date": "2026-12-10",
+  "release": "WGI 2026 update, historical series recalculated",
+  "url": "https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx",
+  "sha256": "67c38d2e9253fb1a72ee302c3b7c47b2ba7b177a04673163796ca1666f506ecb",
+  "bytes": 10958620,
+  "risk_definition": "1 - equal mean of SIX governance scores (0-100) / 100; complete six required",
+  "main_year_alignment": "same year 2017-2025, retrospective association, not real-time prediction",
+  "missing_policy": "strict index retained; main conservative upper bound r=1 for missing; lower r=0, complete-case and foreign/value bounds reported",
+  "primary_rows": 297,
+  "primary_missing_risk_rows": 1,
+  "all_missing_country_rows": 1,
+  "missing_countries": [
+    "紐喀里多尼亞"
+  ]
+}

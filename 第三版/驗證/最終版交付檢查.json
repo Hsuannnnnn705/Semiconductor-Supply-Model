@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "check": "Public report figures load",
+      "passed": true,
+      "observations": 6
+    },
+    {
+      "check": "Public report has complete methods/results/sensitivity/validation sections",
+      "passed": true,
+      "observations": 11
+    },
+    {
+      "check": "Public report has no team-directed editing prompts",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Public report fits mobile width",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Workbook row count 四模式主情境",
+      "passed": true,
+      "observations": 132
+    },
+    {
+      "check": "Workbook row count 完整敏感度",
+      "passed": true,
+      "observations": 7128
+    },
+    {
+      "check": "Workbook row count 出口參數敏感度",
+      "passed": true,
+      "observations": 792
+    },
+    {
+      "check": "Workbook row count 策略比較",
+      "passed": true,
+      "observations": 297
+    },
+    {
+      "check": "Workbook row count 共同來源衝擊",
+      "passed": true,
+      "observations": 495
+    },
+    {
+      "check": "Workbook row count 全部單國情境",
+      "passed": true,
+      "observations": 6030
+    },
+    {
+      "check": "SQLite includes new model tables and remains valid",
+      "passed": true,
+      "observations": 1
+    },
+    {
+      "check": "Numerical model checks all passed",
+      "passed": true,
+      "observations": 21
+    },
+    {
+      "check": "Continuous browser model checks all passed",
+      "passed": true,
+      "observations": 17
+    }
+  ],
+  "all_passed": true
+}

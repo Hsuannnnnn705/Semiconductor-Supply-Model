@@ -1,0 +1,24 @@
+{
+  "source": "C:\\Users\\yvonn\\OneDrive\\文件\\管理與科技專題\\第三版\\資料庫\\原始進口Excel",
+  "files": 90,
+  "monthly_files": 45,
+  "yearly_files": 45,
+  "materials": 44,
+  "stages": {
+    "晶圓製造": 22,
+    "上游原料": 16,
+    "封裝測試": 6
+  },
+  "monthly_rows": 34869,
+  "yearly_rows": 5441,
+  "duplicates": 1145,
+  "excluded_source_records": 470,
+  "excluded_reasons": {
+    "out_of_scope_code_in_cerium_file": 339,
+    "supplementary_protected_product_do_not_sum": 65,
+    "supplementary_protected_country_do_not_sum": 66
+  },
+  "unmatched": [
+    "年\\後端\\單晶粒積體電路、混合積體電路、多晶粒積體電路、薄膜型積體電路、光積體電路之光罩或網線(年) (2).xls"
+  ]
+}

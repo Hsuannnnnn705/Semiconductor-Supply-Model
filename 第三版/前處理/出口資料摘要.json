@@ -1,0 +1,48 @@
+{
+  "files": 8,
+  "rows": 2806,
+  "reporters": [
+    "BEL",
+    "CHN",
+    "DEU",
+    "FRA",
+    "JPN",
+    "KOR",
+    "NLD",
+    "SGP",
+    "USA"
+  ],
+  "reporter_count": 9,
+  "hs6_count": 37,
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "classifications": {
+    "H5": 1497,
+    "H6": 1275,
+    "H4": 34
+  },
+  "strict_usable_mass_rows": 2020,
+  "broad_usable_mass_rows": 2726,
+  "estimated_mass_used_rows": 706,
+  "unusable_mass_rows": 80,
+  "strict_mass_fallback_rows": 612,
+  "net_weight_estimated_flags": 1215,
+  "units": {
+    "kg": 2502,
+    "m³": 27,
+    "N/A": 277
+  },
+  "duplicates": 0,
+  "partner": "World",
+  "flow": "Export",
+  "not_taiwan_exports": true
+}

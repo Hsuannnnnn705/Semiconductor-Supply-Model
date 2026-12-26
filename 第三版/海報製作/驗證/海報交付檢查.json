@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "check": "All poster text boxes fit without shrinking fonts",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "One poster page, no template instruction page",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "check": "PDF final size is 70 x 99.1 cm",
+      "passed": true,
+      "detail": [
+        70.00000005277778,
+        99.1000000611111
+      ]
+    },
+    {
+      "check": "PDF text remains selectable",
+      "passed": true,
+      "detail": 2028
+    },
+    {
+      "check": "All important objects keep 2cm safe margin",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "All text >=24pt; title 88pt and headings 46pt",
+      "passed": true,
+      "detail": 24
+    },
+    {
+      "check": "Title has only two lines",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No invented contact, QR or authors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PPTX package integrity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PPTX exact size, one editable slide",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PPTX uses native editable text and vector shapes",
+      "passed": true,
+      "detail": [
+        98,
+        115
+      ]
+    },
+    {
+      "check": "PPTX internal relationships resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Independent charts have transparent PNG backgrounds",
+      "passed": true,
+      "detail": [
+        {
+          "file": "圖1_四模式缺口中位數.png",
+          "pixels": [
+            4799,
+            2115
+          ],
+          "has_transparent_pixels": true
+        },
+        {
+          "file": "圖2_替代治理暴露降幅.png",
+          "pixels": [
+            4788,
+            2327
+          ],
+          "has_transparent_pixels": true
+        },
+        {
+          "file": "圖3_最佳化可用範圍.png",
+          "pixels": [
+            4797,
+            1065
+          ],
+          "has_transparent_pixels": true
+        },
+        {
+          "file": "圖4_配置流程.png",
+          "pixels": [
+            2600,
+            1066
+          ],
+          "has_transparent_pixels": true
+        }
+      ]
+    },
+    {
+      "check": "Chinese text near 800-1200 target",
+      "passed": true,
+      "detail": 810
+    },
+    {
+      "check": "Poster contains AI disclosure and source labels",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "all_passed": true
+}

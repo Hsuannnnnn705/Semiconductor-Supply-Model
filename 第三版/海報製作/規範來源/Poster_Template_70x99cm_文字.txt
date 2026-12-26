@@ -1,0 +1,51 @@
+PAGE 1
+Logo Logo / QR
+Poster Title (Up to Two Lines)
+海報標題（最多兩行）
+Author A, Author B, Author C  ｜ 作者姓名
+Department, National Tsing Hua University  ｜ 系所、單位
+1. Background 研究背景
+Why does this problem matter? State the gap in 3 to 4 
+sentences.
+說明研究動機與缺口，3 至 4 句即可。
+2. Research Questions 研究問題
+RQ1 …
+RQ2 …
+列出 1 至 3 個研究問題或假設。
+3. Method 研究方法
+Participants / data source, design, measures, analysis.
+研究對象或資料來源、研究設計、測量工具、分析方法。
+A flowchart or framework diagram works well here.
+建議放研究架構圖或流程圖。
+4. Results 研究結果
+Lead with the key finding in one sentence, then show the 
+evidence.
+先用一句話寫出主要發現，再放圖表。
+Figure / Table 圖表區
+(at least 150 dpi; 300 dpi for photos)
+5. Conclusion 討論與結論
+What do the results mean, for whom, and what are the 
+limits?
+結果的意涵、對誰有用、研究限制與後續方向。
+References 參考文獻
+APA 7th edition, 3 to 6 key sources. 24 pt minimum.
+以 APA 第 7 版列出 3 至 6 筆主要文獻，字級不小於 24 pt。
+Contact 聯絡資訊
+Email / QR code
+Acknowledgement 致謝
+
+PAGE 2
+Template Guide 使用說明
+Item 項目 Spec 規格
+Size 尺寸 70 × 99.1 cm portrait（A1 等比例放大）
+Bleed 出血 若印刷廠要求，四邊各加 3 mm，成品檔為 70.6 × 99.7 cm
+Safe margin 安全邊界 文字與重要圖表距離邊緣至少 2 cm
+Title 標題 80–100 pt, bold
+Headings 段落標題 44–54 pt, bold
+Body 內文 28–36 pt；不小於 24 pt
+Images 圖片 至少 150 dpi，照片 300 dpi；勿從網頁截低解析度圖
+Word count 字數 全篇英文約 500–800 字，中文約 800–1,200 字
+Colour 配色 本模板不含配色，由設計廠商統一設計；請勿自行加底色
+Export 輸出 File > Export > PDF，選「高品質列印」；同時繳交 .pptx 原始檔
+File name 檔名 GroupNo_Title_Poster.pdf，例如 G03_AIandWork_Poster.pdf
+Delete 刪除 繳交前請刪除本說明頁（第 2 頁）

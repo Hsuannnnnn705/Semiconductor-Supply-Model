@@ -1,0 +1,22 @@
+﻿field,meaning
+material_id,穩定材料識別碼，對應CCC稅則籃子
+gap_rate,剩餘缺口公斤數 / 基準總公斤數
+replacement_rate,補回公斤數 / 中斷公斤數；無中斷時空白
+replacement_spend_usd,實際配置到的替代採購費；用了缺價來源即空白
+delta_cost_usd,替代採購費減被取代來源同量基準費；未計缺口損失，可為負
+minimum_cost_usd,全部有容量候選價格完整時，同補貨量的M1最低採購費
+budget_limit_usd,minimum_cost_usd × (1+budget_premium)
+budget_premium,允許相對最低替代採購費增加的比例；不是總進口成本漲幅
+replacement_governance_exposure,Σ替代公斤×治理風險權重 / 基準總公斤數；不是機率
+base_replacement_governance_exposure,M1配置以相同治理權重計算的替代暴露
+governance_exposure_reduction,(M1暴露-M3暴露)/M1暴露；只衡量替代流量
+optimization_status,optimized=完成；fallback_missing_candidate_prices=缺價沿用M1；no_replacement=無替代量
+budget_certified,僅optimized為真，表示在本模型假設內符合採購預算
+value_risk_upper,2023–2025金額治理加權HHI，治理缺值採r=1上界
+value_risk_lower,相同指標但治理缺值採r=0下界
+quantity_risk_upper,2023–2025公斤治理加權HHI上界
+risk_bound,配置使用治理缺值的upper或lower界；缺值不是觀測分數
+risk_upper,有完整六項分數時為1-平均/100；否則為1
+risk_lower,有完整六項分數時為1-平均/100；否則為0
+cap,可分配替代公斤上限，沿用M1；不是已驗證閒置產能
+x,配置給該來源的替代公斤數

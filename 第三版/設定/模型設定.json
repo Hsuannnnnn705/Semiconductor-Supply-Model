@@ -1,0 +1,67 @@
+{
+  "baseline_year": 2025,
+  "history_start": 2017,
+  "history_end": 2024,
+  "exclude_tw_reimports": true,
+  "material_ids": [],
+  "primary_shock": 0.5,
+  "primary_realization": 0.3,
+  "primary_markup": 0.2,
+  "shock_grid": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "realization_grid": [
+    0.0,
+    0.3,
+    0.6,
+    1.0
+  ],
+  "markup_grid": [
+    0.0,
+    0.2,
+    0.5
+  ],
+  "common_shock_countries": [
+    "日本",
+    "中國大陸",
+    "美國",
+    "南韓",
+    "德國"
+  ],
+  "scope_note": "33材料全部保留；治理為代理指標；固定最大補貨量下比較成本與治理暴露，不把WGI當斷供機率。",
+  "version": "第三版",
+  "build_date": "2026-12-17",
+  "export_year": 2025,
+  "primary_export_capture": 0.05,
+  "primary_include_estimated": false,
+  "primary_mode": "export_screen",
+  "export_capture_grid": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "export_year_grid": [
+    2024,
+    2025
+  ],
+  "export_quality_grid": [
+    false,
+    true
+  ],
+  "risk_year": 2025,
+  "risk_window": [
+    2023,
+    2024,
+    2025
+  ],
+  "budget_premiums": [
+    0,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "primary_budget_premium": 0.1,
+  "release": "final"
+}

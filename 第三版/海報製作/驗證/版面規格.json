@@ -1,0 +1,19 @@
+{
+  "size_cm": [
+    70,
+    99.1
+  ],
+  "slides": 1,
+  "min_text_pt": 24,
+  "title_pt": 88,
+  "headings_pt": 46,
+  "chinese_characters": 810,
+  "safe_margin_cm": 2,
+  "contact_and_qr": "blank as requested",
+  "author_and_group": "editable blank fields",
+  "source_result_files": [
+    "輸出結果/結果摘要.json",
+    "輸出結果/完整分析摘要.json",
+    "輸出結果/第二三版比較.csv"
+  ]
+}

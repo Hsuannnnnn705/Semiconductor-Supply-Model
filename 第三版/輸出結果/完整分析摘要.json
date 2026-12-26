@@ -1,0 +1,13 @@
+{
+  "core_sensitivity": 7128,
+  "export_sensitivity": 792,
+  "strategy_comparison": 297,
+  "common_shocks": 495,
+  "four_mode_comparison": 132,
+  "median_gaps": {
+    "historical": 0.1954613673273125,
+    "export_screen": 0.19607407509771013,
+    "export_expand": 0.037162309194475586,
+    "risk_budget": 0.19607407509771013
+  }
+}

@@ -1,0 +1,1605 @@
+[
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 56.69291338582677,
+    "w": 1870.8661417322835,
+    "h": 219.99999999999997,
+    "lines": [
+      "治理資訊能改善部分替代採購配置",
+      "但不會增加可補數量"
+    ],
+    "size": 88,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 101.19999999999999,
+    "tag": "title",
+    "raw": "治理資訊能改善部分替代採購配置\n但不會增加可補數量",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 300.4724409448819,
+    "w": 1870.8661417322835,
+    "h": 42.6,
+    "lines": [
+      "組別：＿＿＿＿　作者：＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿"
+    ],
+    "size": 30,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 36.6,
+    "tag": "authors",
+    "raw": "組別：＿＿＿＿　作者：＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 348.66141732283467,
+    "w": 1870.8661417322835,
+    "h": 39.76,
+    "lines": [
+      "國立清華大學科技管理學院學士班　｜　管理與科技專題　｜　授課教師：郭孟倫 博士"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "affiliation",
+    "raw": "國立清華大學科技管理學院學士班　｜　管理與科技專題　｜　授課教師：郭孟倫 博士",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 56.69291338582677,
+    "y": 402.5196850393701,
+    "w": 1870.8661417322835,
+    "h": 0.0,
+    "width": 0.7,
+    "color": "707070",
+    "tag": "line"
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 428.0314960629921,
+    "w": 623.6220472440945,
+    "h": 60.720000000000006,
+    "lines": [
+      "1 研究背景"
+    ],
+    "size": 46,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 51.52,
+    "tag": "heading",
+    "raw": "1 研究背景",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 487.5590551181102,
+    "w": 623.6220472440945,
+    "h": 229.20000000000002,
+    "lines": [
+      "供應鏈風險管理需區分中斷來源與後果",
+      "（Jüttner et al., 2003）；韌性策略也存在成本",
+      "取捨（Tang, 2006）。然而，來源集中或治理",
+      "分數，不能直接回答中斷後能補多少。本研究",
+      "以台灣33項材料，整合供應數量、出口規模與",
+      "治理資訊，分析可補數量與採購配置。"
+    ],
+    "size": 30,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 37.2,
+    "tag": "background",
+    "raw": "供應鏈風險管理需區分中斷來源與後果（Jüttner et al., 2003）；韌性策略也存在成本取捨（Tang, 2006）。然而，來源集中或治理分數，不能直接回答中斷後能補多少。本研究以台灣33項材料，整合供應數量、出口規模與治理資訊，分析可補數量與採購配置。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 824.8818897637796,
+    "w": 623.6220472440945,
+    "h": 60.720000000000006,
+    "lines": [
+      "2 研究問題"
+    ],
+    "size": 46,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 51.52,
+    "tag": "heading",
+    "raw": "2 研究問題",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 887.2440944881889,
+    "w": 623.6220472440945,
+    "h": 156.0,
+    "lines": [
+      "RQ1　加入出口限制與候選來源，供應缺口如",
+      "何改變？",
+      "RQ2　補貨量不變時，額外預算能否改善替代",
+      "採購的治理暴露？"
+    ],
+    "size": 30,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 37.5,
+    "tag": "questions",
+    "raw": "RQ1　加入出口限制與候選來源，供應缺口如何改變？\nRQ2　補貨量不變時，額外預算能否改善替代採購的治理暴露？",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 1105.511811023622,
+    "w": 623.6220472440945,
+    "h": 60.720000000000006,
+    "lines": [
+      "3 研究方法"
+    ],
+    "size": 46,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 51.52,
+    "tag": "heading",
+    "raw": "3 研究方法",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 1167.8740157480315,
+    "w": 623.6220472440945,
+    "h": 177.79999999999998,
+    "lines": [
+      "年度靜態情境分析：2017–2025年進口資料，以",
+      "2025年為數量與價格基準，排除台灣復進口。資",
+      "料含90份進口表、8份全球出口表，涵蓋9經濟體",
+      "與37個HS6；治理採WGI六面向（關務署，無日",
+      "期；UNSD，無日期；World Bank，2026）。"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.44,
+    "tag": "method",
+    "raw": "年度靜態情境分析：2017–2025年進口資料，以2025年為數量與價格基準，排除台灣復進口。資料含90份進口表、8份全球出口表，涵蓋9經濟體與37個HS6；治理採WGI六面向（關務署，無日期；UNSD，無日期；World Bank，2026）。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 56.69291338582677,
+    "y": 1359.916535433071,
+    "w": 623.6220472440945,
+    "h": 51.023622047244096,
+    "color": null,
+    "stroke": "888888",
+    "tag": "framework"
+  },
+  {
+    "kind": "text",
+    "x": 68.03149606299212,
+    "y": 1367.8535433070867,
+    "w": 600.9448818897638,
+    "h": 39.76,
+    "lines": [
+      "1　最大化可補數量"
+    ],
+    "size": 28,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "framework",
+    "raw": "1　最大化可補數量",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 325.98425196850394,
+    "y": 1413.7748031496062,
+    "w": 85.03937007874015,
+    "h": 39.76,
+    "lines": [
+      "↓"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "framework",
+    "raw": "↓",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 56.69291338582677,
+    "y": 1439.2866141732284,
+    "w": 623.6220472440945,
+    "h": 51.023622047244096,
+    "color": null,
+    "stroke": "888888",
+    "tag": "framework"
+  },
+  {
+    "kind": "text",
+    "x": 68.03149606299212,
+    "y": 1447.2236220472441,
+    "w": 600.9448818897638,
+    "h": 39.76,
+    "lines": [
+      "2　計算同補貨量最低採購費"
+    ],
+    "size": 28,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "framework",
+    "raw": "2　計算同補貨量最低採購費",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 325.98425196850394,
+    "y": 1493.1448818897636,
+    "w": 85.03937007874015,
+    "h": 39.76,
+    "lines": [
+      "↓"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "framework",
+    "raw": "↓",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 56.69291338582677,
+    "y": 1518.6566929133858,
+    "w": 623.6220472440945,
+    "h": 51.023622047244096,
+    "color": null,
+    "stroke": "888888",
+    "tag": "framework"
+  },
+  {
+    "kind": "text",
+    "x": 68.03149606299212,
+    "y": 1526.5937007874015,
+    "w": 600.9448818897638,
+    "h": 39.76,
+    "lines": [
+      "3　在預算內最小化治理暴露"
+    ],
+    "size": 28,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "framework",
+    "raw": "3　在預算內最小化治理暴露",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 1600.8614173228345,
+    "w": 623.6220472440945,
+    "h": 108.07999999999998,
+    "lines": [
+      "治理權重 r＝1－WGI六面向平均／100。",
+      "替代治理暴露＝Σ（替代公斤×r）／原總進口公",
+      "斤；它不是斷供機率。"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "definitions",
+    "raw": "治理權重 r＝1－WGI六面向平均／100。\n替代治理暴露＝Σ（替代公斤×r）／原總進口公斤；它不是斷供機率。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 1723.1839370078737,
+    "w": 623.6220472440945,
+    "h": 108.91999999999999,
+    "lines": [
+      "主情境：最大數量來源減供50%；歷史潛力實現",
+      "30%、單位價值漲20%、出口轉供5%。M3採購預",
+      "算上限為同補貨量最低費用的110%。"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.44,
+    "tag": "settings",
+    "raw": "主情境：最大數量來源減供50%；歷史潛力實現30%、單位價值漲20%、出口轉供5%。M3採購預算上限為同補貨量最低費用的110%。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 428.0314960629921,
+    "w": 1190.551181102362,
+    "h": 60.720000000000006,
+    "lines": [
+      "4 研究結果"
+    ],
+    "size": 46,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 51.52,
+    "tag": "heading",
+    "raw": "4 研究結果",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 490.3937007874016,
+    "w": 1190.551181102362,
+    "h": 93.6,
+    "lines": [
+      "最多增加10%替代採購預算，4／33項材料",
+      "可降低替代治理暴露；補貨量與M1相同。"
+    ],
+    "size": 36,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 43.199999999999996,
+    "tag": "lead",
+    "raw": "最多增加10%替代採購預算，4／33項材料\n可降低替代治理暴露；補貨量與M1相同。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 603.7795275590552,
+    "w": 1190.551181102362,
+    "h": 45.44,
+    "lines": [
+      "圖1｜缺口中位數：M3維持M1，M2屬候選探索"
+    ],
+    "size": 32,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 39.04,
+    "tag": "figure_title",
+    "raw": "圖1｜缺口中位數：M3維持M1，M2屬候選探索",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 793.7007874015748,
+    "y": 1031.8110236220473,
+    "w": 1020.4724409448819,
+    "h": 0.0,
+    "width": 0.35,
+    "color": "D3D3D3",
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1018.2047244094489,
+    "w": 51.023622047244096,
+    "h": 34.08,
+    "lines": [
+      "0"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart1",
+    "raw": "0",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 793.7007874015748,
+    "y": 973.9842519685039,
+    "w": 1020.4724409448819,
+    "h": 0.0,
+    "width": 0.35,
+    "color": "D3D3D3",
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 960.3779527559055,
+    "w": 51.023622047244096,
+    "h": 34.08,
+    "lines": [
+      "5"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart1",
+    "raw": "5",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 793.7007874015748,
+    "y": 916.1574803149606,
+    "w": 1020.4724409448819,
+    "h": 0.0,
+    "width": 0.35,
+    "color": "D3D3D3",
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 902.5511811023622,
+    "w": 51.023622047244096,
+    "h": 34.08,
+    "lines": [
+      "10"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart1",
+    "raw": "10",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 793.7007874015748,
+    "y": 858.3307086614172,
+    "w": 1020.4724409448819,
+    "h": 0.0,
+    "width": 0.35,
+    "color": "D3D3D3",
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 844.7244094488188,
+    "w": 51.023622047244096,
+    "h": 34.08,
+    "lines": [
+      "15"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart1",
+    "raw": "15",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 793.7007874015748,
+    "y": 800.5039370078739,
+    "w": 1020.4724409448819,
+    "h": 0.0,
+    "width": 0.35,
+    "color": "D3D3D3",
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 786.8976377952755,
+    "w": 51.023622047244096,
+    "h": 34.08,
+    "lines": [
+      "20"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart1",
+    "raw": "20",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 793.7007874015748,
+    "y": 742.6771653543307,
+    "w": 1020.4724409448819,
+    "h": 0.0,
+    "width": 0.35,
+    "color": "D3D3D3",
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 729.0708661417323,
+    "w": 51.023622047244096,
+    "h": 34.08,
+    "lines": [
+      "25"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart1",
+    "raw": "25",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 850.3937007874016,
+    "y": 805.7530265115302,
+    "w": 141.73228346456693,
+    "h": 226.05799711051702,
+    "color": "656565",
+    "stroke": null,
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 822.0472440944882,
+    "y": 757.5640501335774,
+    "w": 198.4251968503937,
+    "h": 48.28,
+    "lines": [
+      "19.55%"
+    ],
+    "size": 34,
+    "bold": true,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 41.48,
+    "tag": "chart1",
+    "raw": "19.55%",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 822.0472440944882,
+    "y": 1044.5669291338584,
+    "w": 198.4251968503937,
+    "h": 69.44,
+    "lines": [
+      "M0",
+      "歷史渠道"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 31.919999999999998,
+    "tag": "chart1",
+    "raw": "M0\n歷史渠道",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 1105.511811023622,
+    "y": 805.0444082649475,
+    "w": 141.73228346456693,
+    "h": 226.7666153570997,
+    "color": "929292",
+    "stroke": null,
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 1077.1653543307086,
+    "y": 756.8554318869948,
+    "w": 198.4251968503937,
+    "h": 48.28,
+    "lines": [
+      "19.61%"
+    ],
+    "size": 34,
+    "bold": true,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 41.48,
+    "tag": "chart1",
+    "raw": "19.61%",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1077.1653543307086,
+    "y": 1044.5669291338584,
+    "w": 198.4251968503937,
+    "h": 69.44,
+    "lines": [
+      "M1",
+      "出口限制"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 31.919999999999998,
+    "tag": "chart1",
+    "raw": "M1\n出口限制",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 1360.6299212598424,
+    "y": 988.8314962639009,
+    "w": 141.73228346456693,
+    "h": 42.97952735814624,
+    "color": "C5C5C5",
+    "stroke": null,
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 1332.283464566929,
+    "y": 940.6425198859481,
+    "w": 198.4251968503937,
+    "h": 48.28,
+    "lines": [
+      "3.72%"
+    ],
+    "size": 34,
+    "bold": true,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 41.48,
+    "tag": "chart1",
+    "raw": "3.72%",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1332.283464566929,
+    "y": 1044.5669291338584,
+    "w": 198.4251968503937,
+    "h": 69.44,
+    "lines": [
+      "M2",
+      "候選探索"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 31.919999999999998,
+    "tag": "chart1",
+    "raw": "M2\n候選探索",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 1615.748031496063,
+    "y": 805.0444082649475,
+    "w": 141.73228346456693,
+    "h": 226.7666153570997,
+    "color": "505050",
+    "stroke": null,
+    "tag": "chart1"
+  },
+  {
+    "kind": "text",
+    "x": 1587.4015748031495,
+    "y": 756.8554318869948,
+    "w": 198.4251968503937,
+    "h": 48.28,
+    "lines": [
+      "19.61%"
+    ],
+    "size": 34,
+    "bold": true,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 41.48,
+    "tag": "chart1",
+    "raw": "19.61%",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1587.4015748031495,
+    "y": 1044.5669291338584,
+    "w": 198.4251968503937,
+    "h": 69.44,
+    "lines": [
+      "M3",
+      "治理配置"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 31.919999999999998,
+    "tag": "chart1",
+    "raw": "M3\n治理配置",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 680.3149606299212,
+    "w": 1190.551181102362,
+    "h": 34.08,
+    "lines": [
+      "剩餘缺口／原總進口量（%）"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart1",
+    "raw": "剩餘缺口／原總進口量（%）",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1133.8582677165355,
+    "w": 1190.551181102362,
+    "h": 62.39999999999999,
+    "lines": [
+      "M2缺口較小來自可行集合擴大，不代表來源已通過資格驗證。",
+      "資料：本研究第三版四模式主情境，33材料分別計算。"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 28.799999999999997,
+    "tag": "source",
+    "raw": "M2缺口較小來自可行集合擴大，不代表來源已通過資格驗證。\n資料：本研究第三版四模式主情境，33材料分別計算。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1218.8976377952756,
+    "w": 1190.551181102362,
+    "h": 45.44,
+    "lines": [
+      "圖2｜治理暴露下降伴隨額外採購費"
+    ],
+    "size": 32,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 39.04,
+    "tag": "figure_title",
+    "raw": "圖2｜治理暴露下降伴隨額外採購費",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1275.5905511811022,
+    "w": 1190.551181102362,
+    "h": 39.76,
+    "lines": [
+      "降幅只涵蓋替代訂單；不等於整體供應風險下降。"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart2",
+    "raw": "降幅只涵蓋替代訂單；不等於整體供應風險下降。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1703.6220472440946,
+    "y": 1309.6062992125985,
+    "w": 223.93700787401576,
+    "h": 57.60000000000001,
+    "lines": [
+      "新增支出",
+      "百萬美元"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 26.400000000000002,
+    "tag": "chart2",
+    "raw": "新增支出\n百萬美元",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1359.7795275590552,
+    "w": 351.496062992126,
+    "h": 36.400000000000006,
+    "lines": [
+      "鋁"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 30.800000000000004,
+    "tag": "chart2",
+    "raw": "鋁",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 1114.015748031496,
+    "y": 1366.2992125984254,
+    "w": 478.978205026276,
+    "h": 31.181102362204726,
+    "color": "737373",
+    "stroke": null,
+    "tag": "chart2"
+  },
+  {
+    "kind": "text",
+    "x": 1602.9152129002916,
+    "y": 1362.0472440944882,
+    "w": 136.06299212598424,
+    "h": 39.76,
+    "lines": [
+      "23.47%"
+    ],
+    "size": 28,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart2",
+    "raw": "23.47%",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1743.3070866141732,
+    "y": 1362.0472440944882,
+    "w": 184.251968503937,
+    "h": 39.76,
+    "lines": [
+      "20.66"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart2",
+    "raw": "20.66",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1437.732283464567,
+    "w": 351.496062992126,
+    "h": 36.400000000000006,
+    "lines": [
+      "丙二酚型環氧樹脂"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 30.800000000000004,
+    "tag": "chart2",
+    "raw": "丙二酚型環氧樹脂",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 1114.015748031496,
+    "y": 1444.251968503937,
+    "w": 204.12429832515963,
+    "h": 31.181102362204726,
+    "color": "737373",
+    "stroke": null,
+    "tag": "chart2"
+  },
+  {
+    "kind": "text",
+    "x": 1328.0613061991753,
+    "y": 1440.0,
+    "w": 136.06299212598424,
+    "h": 39.76,
+    "lines": [
+      "10.00%"
+    ],
+    "size": 28,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart2",
+    "raw": "10.00%",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1743.3070866141732,
+    "y": 1440.0,
+    "w": 184.251968503937,
+    "h": 39.76,
+    "lines": [
+      "0.17"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart2",
+    "raw": "0.17",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1515.6850393700788,
+    "w": 351.496062992126,
+    "h": 67.2,
+    "lines": [
+      "石英反應管",
+      "及支撐器"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 30.800000000000004,
+    "tag": "chart2",
+    "raw": "石英反應管\n及支撐器",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 1114.015748031496,
+    "y": 1522.2047244094488,
+    "w": 147.28455438670483,
+    "h": 31.181102362204726,
+    "color": "737373",
+    "stroke": null,
+    "tag": "chart2"
+  },
+  {
+    "kind": "text",
+    "x": 1271.2215622607205,
+    "y": 1517.9527559055118,
+    "w": 136.06299212598424,
+    "h": 39.76,
+    "lines": [
+      "7.22%"
+    ],
+    "size": 28,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart2",
+    "raw": "7.22%",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1743.3070866141732,
+    "y": 1517.9527559055118,
+    "w": 184.251968503937,
+    "h": 39.76,
+    "lines": [
+      "0.74"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart2",
+    "raw": "0.74",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1593.6377952755906,
+    "w": 351.496062992126,
+    "h": 36.400000000000006,
+    "lines": [
+      "螢石"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 30.800000000000004,
+    "tag": "chart2",
+    "raw": "螢石",
+    "italic_ranges": []
+  },
+  {
+    "kind": "rect",
+    "x": 1114.015748031496,
+    "y": 1600.1574803149606,
+    "w": 99.7443584549202,
+    "h": 31.181102362204726,
+    "color": "737373",
+    "stroke": null,
+    "tag": "chart2"
+  },
+  {
+    "kind": "text",
+    "x": 1223.681366328936,
+    "y": 1595.9055118110236,
+    "w": 136.06299212598424,
+    "h": 39.76,
+    "lines": [
+      "4.89%"
+    ],
+    "size": 28,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart2",
+    "raw": "4.89%",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1743.3070866141732,
+    "y": 1595.9055118110236,
+    "w": 184.251968503937,
+    "h": 39.76,
+    "lines": [
+      "0.10"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "right",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart2",
+    "raw": "0.10",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 1114.015748031496,
+    "y": 1697.9527559055118,
+    "w": 0.0,
+    "h": 8.503937007874136,
+    "width": 0.5,
+    "color": "707070",
+    "tag": "chart2"
+  },
+  {
+    "kind": "text",
+    "x": 1079.9999999999998,
+    "y": 1712.1259842519685,
+    "w": 85.03937007874015,
+    "h": 34.08,
+    "lines": [
+      "0"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart2",
+    "raw": "0",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 1318.1102362204724,
+    "y": 1697.9527559055118,
+    "w": 0.0,
+    "h": 8.503937007874136,
+    "width": 0.5,
+    "color": "707070",
+    "tag": "chart2"
+  },
+  {
+    "kind": "text",
+    "x": 1284.0944881889764,
+    "y": 1712.1259842519685,
+    "w": 85.03937007874015,
+    "h": 34.08,
+    "lines": [
+      "10"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart2",
+    "raw": "10",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 1522.2047244094488,
+    "y": 1697.9527559055118,
+    "w": 0.0,
+    "h": 8.503937007874136,
+    "width": 0.5,
+    "color": "707070",
+    "tag": "chart2"
+  },
+  {
+    "kind": "text",
+    "x": 1488.1889763779525,
+    "y": 1712.1259842519685,
+    "w": 85.03937007874015,
+    "h": 34.08,
+    "lines": [
+      "20"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart2",
+    "raw": "20",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 1624.251968503937,
+    "y": 1697.9527559055118,
+    "w": 0.0,
+    "h": 8.503937007874136,
+    "width": 0.5,
+    "color": "707070",
+    "tag": "chart2"
+  },
+  {
+    "kind": "text",
+    "x": 1590.2362204724407,
+    "y": 1712.1259842519685,
+    "w": 85.03937007874015,
+    "h": 34.08,
+    "lines": [
+      "25"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart2",
+    "raw": "25",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1114.015748031496,
+    "y": 1751.811023622047,
+    "w": 651.9685039370079,
+    "h": 34.08,
+    "lines": [
+      "替代治理暴露降幅（%）"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "chart2",
+    "raw": "替代治理暴露降幅（%）",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1791.496062992126,
+    "w": 1190.551181102362,
+    "h": 34.08,
+    "lines": [
+      "資料：本研究第三版M3與同情境M1比較；預算增幅10%。"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "source",
+    "raw": "資料：本研究第三版M3與同情境M1比較；預算增幅10%。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1856.6929133858268,
+    "w": 1190.551181102362,
+    "h": 45.44,
+    "lines": [
+      "圖3｜缺價限制了可認定的最佳化範圍"
+    ],
+    "size": 32,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 39.04,
+    "tag": "figure_title",
+    "raw": "圖3｜缺價限制了可認定的最佳化範圍",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 1927.55905511811,
+    "w": 379.84251968503935,
+    "h": 107.92,
+    "lines": [
+      "20"
+    ],
+    "size": 76,
+    "bold": true,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 92.72,
+    "tag": "chart3",
+    "raw": "20",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 2021.1023622047244,
+    "w": 379.84251968503935,
+    "h": 39.76,
+    "lines": [
+      "完成預算內配置"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart3",
+    "raw": "完成預算內配置",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1133.8582677165355,
+    "y": 1927.55905511811,
+    "w": 379.84251968503935,
+    "h": 107.92,
+    "lines": [
+      "12"
+    ],
+    "size": 76,
+    "bold": true,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 92.72,
+    "tag": "chart3",
+    "raw": "12",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1133.8582677165355,
+    "y": 2021.1023622047244,
+    "w": 379.84251968503935,
+    "h": 39.76,
+    "lines": [
+      "缺價，採M1配置"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart3",
+    "raw": "缺價，採M1配置",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1530.708661417323,
+    "y": 1927.55905511811,
+    "w": 379.84251968503935,
+    "h": 107.92,
+    "lines": [
+      "1"
+    ],
+    "size": 76,
+    "bold": true,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 92.72,
+    "tag": "chart3",
+    "raw": "1",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1530.708661417323,
+    "y": 2021.1023622047244,
+    "w": 379.84251968503935,
+    "h": 39.76,
+    "lines": [
+      "沒有可補量"
+    ],
+    "size": 28,
+    "bold": false,
+    "align": "center",
+    "font": "Microsoft JhengHei",
+    "lh": 34.16,
+    "tag": "chart3",
+    "raw": "沒有可補量",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 737.007874015748,
+    "y": 2069.2913385826773,
+    "w": 1190.551181102362,
+    "h": 34.08,
+    "lines": [
+      "資料：本研究第三版主情境，共33項；缺價不填為零。"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 29.28,
+    "tag": "source",
+    "raw": "資料：本研究第三版主情境，共33項；缺價不填為零。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 56.69291338582677,
+    "y": 2154.3307086614172,
+    "w": 1870.8661417322835,
+    "h": 0.0,
+    "width": 0.7,
+    "color": "707070",
+    "tag": "line"
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 2177.007874015748,
+    "w": 1870.8661417322835,
+    "h": 60.720000000000006,
+    "lines": [
+      "5 討論與結論"
+    ],
+    "size": 46,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 51.52,
+    "tag": "heading",
+    "raw": "5 討論與結論",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 2239.3700787401576,
+    "w": 1870.8661417322835,
+    "h": 153.6,
+    "lines": [
+      "• 對採購管理：先看能否補足，再比較多付多少費用能改善來源治理配置。",
+      "• 本研究將「來源結構」與「中斷後可補量」分開；治理資訊改善配置，不會創造供應容量。",
+      "• 限制：出口不是閒置產能，國別治理不是斷供機率；費用未含停產、庫存與交期。",
+      "• 後續方向：以供應商資格、可交付量與到貨時間，檢驗年度情境的實務可行性。"
+    ],
+    "size": 30,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 36.9,
+    "tag": "conclusion",
+    "raw": "• 對採購管理：先看能否補足，再比較多付多少費用能改善來源治理配置。\n• 本研究將「來源結構」與「中斷後可補量」分開；治理資訊改善配置，不會創造供應容量。\n• 限制：出口不是閒置產能，國別治理不是斷供機率；費用未含停產、庫存與交期。\n• 後續方向：以供應商資格、可交付量與到貨時間，檢驗年度情境的實務可行性。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "line",
+    "x": 56.69291338582677,
+    "y": 2446.299212598425,
+    "w": 1870.8661417322835,
+    "h": 0.0,
+    "width": 0.7,
+    "color": "707070",
+    "tag": "line"
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 2454.803149606299,
+    "w": 1530.708661417323,
+    "h": 60.720000000000006,
+    "lines": [
+      "參考文獻 References"
+    ],
+    "size": 46,
+    "bold": true,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 51.52,
+    "tag": "heading",
+    "raw": "參考文獻 References",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 2511.4960629921256,
+    "w": 1530.708661417323,
+    "h": 57.60000000000001,
+    "lines": [
+      "Jüttner, U., Peck, H., & Christopher, M. (2003). Supply chain risk management: Outlining an agenda for future research. International Journal of",
+      "Logistics Research and Applications, 6(4), 197–210. https://doi.org/10.1080/13675560310001627016"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Arial",
+    "lh": 26.400000000000002,
+    "tag": "reference",
+    "raw": "Jüttner, U., Peck, H., & Christopher, M. (2003). Supply chain risk management: Outlining an agenda for future research. International Journal of Logistics Research and Applications, 6(4), 197–210. https://doi.org/10.1080/13675560310001627016",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 2566.563779527559,
+    "w": 1530.708661417323,
+    "h": 57.60000000000001,
+    "lines": [
+      "Tang, C. S. (2006). Robust strategies for mitigating supply chain disruptions. International Journal of Logistics: Research and Applications, 9(1),",
+      "33–45. https://doi.org/10.1080/13675560500405584"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Arial",
+    "lh": 26.400000000000002,
+    "tag": "reference",
+    "raw": "Tang, C. S. (2006). Robust strategies for mitigating supply chain disruptions. International Journal of Logistics: Research and Applications, 9(1), 33–45. https://doi.org/10.1080/13675560500405584",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 2621.631496062992,
+    "w": 1530.708661417323,
+    "h": 31.200000000000003,
+    "lines": [
+      "World Bank. (2026). Worldwide Governance Indicators, 2026 update [Data set]. https://www.govindicators.org"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Arial",
+    "lh": 26.400000000000002,
+    "tag": "reference",
+    "raw": "World Bank. (2026). Worldwide Governance Indicators, 2026 update [Data set]. https://www.govindicators.org",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 2650.299212598425,
+    "w": 1530.708661417323,
+    "h": 31.200000000000003,
+    "lines": [
+      "財政部關務署。（無日期）。海關進出口統計［資料集］。https://portal.sw.nat.gov.tw/APGA/GA30"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 26.400000000000002,
+    "tag": "reference",
+    "raw": "財政部關務署。（無日期）。海關進出口統計［資料集］。https://portal.sw.nat.gov.tw/APGA/GA30",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 2678.9669291338587,
+    "w": 1530.708661417323,
+    "h": 31.200000000000003,
+    "lines": [
+      "United Nations Statistics Division. (n.d.). UN Comtrade [Data set]. https://comtradeplus.un.org/"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Arial",
+    "lh": 26.400000000000002,
+    "tag": "reference",
+    "raw": "United Nations Statistics Division. (n.d.). UN Comtrade [Data set]. https://comtradeplus.un.org/",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 56.69291338582677,
+    "y": 2711.8866141732287,
+    "w": 1530.708661417323,
+    "h": 32.4,
+    "lines": [
+      "AI使用：ChatGPT／Codex協助程式、圖表與文字；以原始資料重算、數量與預算約束及跨工具對照查核。"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 27.599999999999998,
+    "tag": "AI",
+    "raw": "AI使用：ChatGPT／Codex協助程式、圖表與文字；以原始資料重算、數量與預算約束及跨工具對照查核。",
+    "italic_ranges": []
+  },
+  {
+    "kind": "text",
+    "x": 1672.4409448818897,
+    "y": 2471.8110236220473,
+    "w": 255.11811023622047,
+    "h": 64.8,
+    "lines": [
+      "Contact",
+      "聯絡資訊／QR"
+    ],
+    "size": 24,
+    "bold": false,
+    "align": "left",
+    "font": "Microsoft JhengHei",
+    "lh": 30.0,
+    "tag": "contact",
+    "raw": "Contact\n聯絡資訊／QR",
+    "italic_ranges": []
+  }
+]
